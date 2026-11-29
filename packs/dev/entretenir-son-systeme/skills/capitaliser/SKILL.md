@@ -79,6 +79,30 @@ nouvelle compétence juste pour ranger quelque chose.
 mordre avant une action, sa version courte doit vivre dans la surface effectivement lue à ce moment.
 Le détail peut rester dans la source canonique et être pointé depuis cette entrée courte.
 
+## 2bis. Séparer la méthode des faits datés — sinon la compétence pourrit
+
+Ranger ce qu'on apprend dans la compétence qui fait la tâche est le bon réflexe pour démarrer.
+Le défaut arrive avec le temps : **une méthode vieillit lentement, un fait vieillit vite** (un prix,
+l'état d'un produit, un chiffre, la décision de la semaine). Quand les deux vivent dans la même
+fiche, personne ne remet le fait à jour, et l'agent relit une information périmée avec la même
+confiance qu'une méthode juste. Anthropic le dit dans son guide des compétences : *« Don't include
+information that will become outdated »*.
+
+**Le tri, phrase par phrase, avant d'écrire dans une compétence** : *cette phrase sera-t-elle fausse
+dans trois mois sans que la méthode ait changé ?*
+
+| Nature | Où elle vit |
+|---|---|
+| déclencheur, étapes, ordre, interdits | `SKILL.md`, court |
+| détail de méthode, pièges, exemples | `references/`, ouvert seulement au besoin |
+| contrôle décidable | un script ou un test appelé par `SKILL.md` |
+| **fait daté** (prix, état d'un produit, chiffre, décision) | **le document du sujet, hors de la compétence** (doc produit, page de la base, CRM) ; la compétence garde une ligne : « le prix vit dans <adresse> » |
+
+Le *pourquoi* d'une règle (la citation datée qui l'a fait naître) reste avec elle : il ne périme pas.
+Un chiffre d'état (« 33 compétences », « 12 € par mois ») sort. Pour le ménage d'un parc existant,
+Claude Code fournit deux commandes : `/doctor prompt-audit` (consignes périmées ou contradictoires
+dans les CLAUDE.md et les compétences) et `/skill-doctor` (coût et usage de chaque compétence).
+
 ## 3. Écrire le fait ET le pourquoi
 
 Une entrée durable garde au minimum :

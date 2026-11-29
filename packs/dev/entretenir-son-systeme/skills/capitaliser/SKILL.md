@@ -127,6 +127,7 @@ La méthode ne dépend pas d'un outil précis.
 | **Notion / wiki / base de connaissance** | page ou base canonique du sujet | historique de page, comparaison avant/après, liens résolus |
 | **Marketing / sales / ops** | process propriétaire, CRM, playbook, automation ou doc de campagne | champ/source relu, run de workflow, version du playbook |
 | **Fichier local / document** | document canonique existant | copie avant/après ou historique de fichier |
+| **Mémoire automatique de Claude Code** (`MEMORY.md`) | seulement ce qui ne concerne que l'utilisateur sur cette machine : elle reste sur l'ordinateur, un autre poste ou un associé ne la voit pas ; ce qui doit voyager va dans un fichier du projet (CLAUDE.md, compétence, document) | `/memory` pour la relire |
 | **Aucune surface persistante accessible** | ne rien prétendre avoir mémorisé | rendre le patch + la destination proposée : **NON PERSISTÉ** |
 
 Utiliser les conventions déjà présentes dans l'environnement. Ne pas imposer Git, un squelette de

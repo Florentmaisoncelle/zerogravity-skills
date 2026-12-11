@@ -196,6 +196,16 @@
           "titre": "Agent local : une tâche qui revient",
           "competences": [
             {
+              "nom": "ecc-continuous-agent-loop",
+              "role": "la boucle qui se contrôle",
+              "pourquoi": "Quand la tâche qui revient doit se vérifier elle-même, passer des évaluations et se reprendre après un échec plutôt que tourner à vide."
+            },
+            {
+              "nom": "ecc-autonomous-agent-harness",
+              "role": "tâches planifiées et mémoire",
+              "pourquoi": "Quand l'agent local doit tenir des tâches planifiées avec une mémoire durable et une file de tâches, en s'appuyant sur les planificateurs natifs de Claude Code."
+            },
+            {
               "nom": "superviser-ses-sessions:loop-creator",
               "role": "comble un vide",
               "pourquoi": "Comble un vide : l'objectif écrit, la reprise après arrêt et le bon moment pour s'arrêter d'une boucle longue, que la commande loop seule ne porte pas."
@@ -207,9 +217,35 @@
           "titre": "Agent cloud en code : assistant ou déclenché par un événement",
           "competences": [
             {
+              "nom": "ecc-agent-harness-construction",
+              "pourquoi": "Pour définir ses outils, ce qu'ils lui rendent et comment il se relève d'une erreur."
+            },
+            {
               "nom": "creer-un-agent-ia:agents-cloud",
               "pourquoi": "Comble un vide : la mise en production d'un agent cloud de bout en bout (budget plafonné, traces, clé côté serveur, essai réel) n'est décrite par aucune compétence publique. Quand il tourne chez ZEROGRAVITY : modèles, budget, traces et déploiement.",
               "role": "comble un vide"
+            }
+          ]
+        },
+        {
+          "slug": "brancher-ce-qui-reveille-l-agent",
+          "titre": "Brancher ce qui réveille l'agent : un horaire ou un événement",
+          "competences": [
+            {
+              "nom": "creer-un-agent-ia:brancher-un-declencheur",
+              "role": "par défaut",
+              "pourquoi": "Choisit entre un horaire et un appel, trouve le signal que l'outil émet, choisit le pont (Make, n8n, Zapier, Apps Script) et l'endroit où l'agent tourne, puis monte la chaîne et la prouve sur un vrai événement."
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "exploiter-un-agent-cloud",
+          "titre": "Exploiter un agent cloud",
+          "competences": [
+            {
+              "nom": "ecc-enterprise-agent-ops",
+              "pourquoi": "Pour le démarrer, le couper, le suivre, le mettre à jour et revenir en arrière."
             }
           ]
         },
@@ -238,6 +274,27 @@
             }
           ],
           "manque": "aucune compétence retenue ici. Les agents de Make se construisent dans Make ; le dépôt officiel integromat/make-skills propose d'autres compétences pour construire des scénarios, que ce workflow ne liste pas."
+        },
+        {
+          "slug": "agent-sur-whatsapp",
+          "titre": "Agent sur WhatsApp : service client ou qualification",
+          "competences": [
+            {
+              "nom": "twilio-ai-agent-architect",
+              "role": "par défaut",
+              "pourquoi": "Pose les bonnes questions (but, canaux dont WhatsApp, mémoire des clients, supervision) puis recommande l'architecture d'un agent conversationnel de service client ou de qualification."
+            },
+            {
+              "nom": "whatsapp-business-integration",
+              "role": "en direct chez Meta",
+              "pourquoi": "Quand on passe directement par l'API WhatsApp Business de Meta : crée l'application, rattache l'entreprise, enregistre le numéro, branche les webhooks et envoie un premier message modèle."
+            },
+            {
+              "nom": "twilio-whatsapp-send-message",
+              "role": "les règles WhatsApp",
+              "pourquoi": "Les règles propres à WhatsApp sur Twilio : fenêtre de 24 heures, messages modèles à faire approuver, bac à sable de test et erreurs d'envoi."
+            }
+          ]
         },
         {
           "slug": "construire-un-serveur-mcp",
@@ -348,6 +405,27 @@
               "pourquoi": "Quand la plateforme retenue est n8n : cherche la cause d'un échec dans les exécutions pendant la recette."
             }
           ]
+        },
+        {
+          "slug": "chercher-l-echec-avant",
+          "titre": "Chercher pourquoi l'agent échouerait avant de l'ouvrir",
+          "competences": [
+            {
+              "nom": "bmad-advanced-elicitation",
+              "role": "par défaut",
+              "pourquoi": "Applique la méthode du pré-mortem (on suppose l'échec, on écrit ce qui l'a causé) avec des relecteurs à froid qui n'ont pas vu la conversation, puis propose une version corrigée."
+            },
+            {
+              "nom": "bmad-review",
+              "role": "la revue adversariale",
+              "pourquoi": "Passe le plan de l'agent ou ses consignes sous une lecture hostile qui doit trouver au moins dix défauts concrets, avec les cas limites et les trous de vérification."
+            },
+            {
+              "nom": "ecc-santa-method",
+              "role": "deux relecteurs indépendants",
+              "pourquoi": "Deux relecteurs indépendants avec la même grille doivent tous deux valider avant l'ouverture de l'agent, avec une boucle de correction puis escalade à un humain."
+            }
+          ]
         }
       ]
     },
@@ -392,6 +470,11 @@
           "titre": "Publier une page du hub interne",
           "competences": [
             {
+              "nom": "data:build-dashboard",
+              "role": "par défaut",
+              "pourquoi": "Le tableau de bord d'Anthropic : une page HTML autonome avec les chiffres, les graphiques et les filtres."
+            },
+            {
               "nom": "project-artifact:project-artifact",
               "role": "la page de projet partagée",
               "pourquoi": "Elle publie une page de projet partageable, tenue à jour au fil du travail."
@@ -423,6 +506,11 @@
           "slug": "evaluer-l-agent-sur-des-cas-reels",
           "titre": "Évaluer l'agent sur des cas réels",
           "competences": [
+            {
+              "nom": "ecc-eval-harness",
+              "role": "par défaut",
+              "pourquoi": "Fixe avant de changer quoi que ce soit des évaluations de capacité et de régression, les note par code, par modèle ou à la main, et suit la fiabilité sur plusieurs essais."
+            },
             {
               "nom": "exploring-ai-failures",
               "role": "les échecs réels",
@@ -462,9 +550,30 @@
       ],
       "taches": [
         {
+          "slug": "faire-le-bilan-d-un-chantier",
+          "titre": "Faire le bilan d'un chantier",
+          "competences": [
+            {
+              "nom": "bmad-retrospective",
+              "role": "par défaut",
+              "pourquoi": "Quand un chantier est fini : tirer ce qui a marché ou non."
+            },
+            {
+              "nom": "ecc-brownfield-retrospective",
+              "role": "un chantier sans méthode",
+              "pourquoi": "Quand le chantier a été mené sans trace : reconstitue les décisions passées et dresse un registre des écarts (réflexion, pratique, manques, choix techniques)."
+            }
+          ]
+        },
+        {
           "slug": "alleger-les-regles",
           "titre": "Ranger une leçon dans les règles toujours chargées",
           "competences": [
+            {
+              "nom": "ecc-rules-distill",
+              "role": "par défaut",
+              "pourquoi": "Lit les compétences installées, en tire les principes qui reviennent partout et les range dans les règles toujours chargées : ajout, révision ou nouveau fichier."
+            },
             {
               "nom": "entretenir-son-systeme:clean-rules-cleanup",
               "role": "comble un vide",

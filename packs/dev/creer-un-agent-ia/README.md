@@ -22,9 +22,12 @@ Ce workflow s'appuie sur des compétences publiques, installées à part. Aucune
 /plugin marketplace add addyosmani/agent-skills
 /plugin marketplace add anthropics/knowledge-work-plugins
 /plugin marketplace add anthropics/skills
+/plugin marketplace add facebook/agentic-tools
+/plugin marketplace add https://github.com/affaan-m/ECC
 /plugin marketplace add integromat/make-skills
 /plugin marketplace add n8n-io/skills
 /plugin marketplace add pydantic/skills
+/plugin marketplace add twilio/ai
 /plugin install agent-skills@addy-agent-skills
 /plugin install atomic-agents@claude-plugins-official
 /plugin install claude-api@anthropic-agent-skills
@@ -32,6 +35,9 @@ Ce workflow s'appuie sur des compétences publiques, installées à part. Aucune
 /plugin install superviser-ses-sessions@zerogravity
 /plugin install consultant-ia@zerogravity
 /plugin install cowork-plugin-management@knowledge-work-plugins
+/plugin install data@knowledge-work-plugins
+/plugin install devtools@facebook
+/plugin install ecc@ecc
 /plugin install engineering@knowledge-work-plugins
 /plugin install example-skills@anthropic-agent-skills
 /plugin install logfire@pydantic-skills
@@ -45,8 +51,12 @@ Ce workflow s'appuie sur des compétences publiques, installées à part. Aucune
 /plugin install skill-creator@claude-plugins-official
 /plugin install small-business@knowledge-work-plugins
 /plugin install superpowers@claude-plugins-official
+/plugin install twilio-developer-kit@twilio
 npx skills add PostHog/skills --skill exploring-ai-failures -a claude-code
+npx skills add bmad-code-org/BMAD-METHOD --skill bmad-advanced-elicitation -a claude-code
 npx skills add bmad-code-org/BMAD-METHOD --skill bmad-architecture -a claude-code
+npx skills add bmad-code-org/BMAD-METHOD --skill bmad-retrospective -a claude-code
+npx skills add bmad-code-org/BMAD-METHOD --skill bmad-review -a claude-code
 npx skills add ericrisco/rsc-harness --skill automation-strategy -a claude-code
 ```
 

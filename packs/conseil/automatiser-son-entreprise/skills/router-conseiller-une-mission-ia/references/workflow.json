@@ -1,0 +1,842 @@
+{
+  "format": "workflow-v1",
+  "slug": "conseiller-une-mission-ia",
+  "titre": "Conseiller une mission IA, de la découverte au plan de déploiement",
+  "resume": "Neuf étapes de conseil pour une mission d'IA ou d'automatisation chez un client : trouver où l'IA aide, cadrer, diagnostiquer le travail réel et en écrire les exigences, optimiser le processus, choisir la stratégie, concevoir, chiffrer, puis spécifier et planifier, et, une fois la solution en service, mesurer le gain. Deux portes d'entrée : un besoin déjà nommé, ou aucun besoin et on découvre d'abord. C'est la porte du pack consultant IA : il tient l'état de la mission et le journal des décisions. En ligne, un agent mène ces étapes par écrit avec la personne ; le consultant relit le chiffrage, la spécification et le plan. Construire, tester et mettre en service passent au workflow « Implémenter l'IA en entreprise ».",
+  "commande": "/router-conseiller-une-mission-ia",
+  "routeur": "router-conseiller-une-mission-ia",
+  "metiers": [
+    "conseil"
+  ],
+  "moment": "demarrer",
+  "dossier_etat": "mission/",
+  "mis_a_jour": "2026-11-21",
+  "methode": {
+    "titre": "Pack consultant IA",
+    "auteur": "Zero Gravity AI",
+    "lien": "https://github.com/Florentmaisoncelle/zerogravity-skills/tree/main/packs/conseil/automatiser-son-entreprise",
+    "note": "Le pack tient la méthode (onze compétences et un routeur), avec son entretien guidé par IA, son module CRM et son module de déploiement d'un assistant IA ; les compétences d'autres éditeurs qu'il cite comme compagnons entrent à l'étape qui les appelle, une fois installées."
+  },
+  "etapes": [
+    {
+      "n": 1,
+      "slug": "decouvrir",
+      "titre": "Découvrir où l'IA peut aider",
+      "optionnelle": "si aucun besoin n'est encore nommé",
+      "rend": "Le contexte de l'entreprise, la cartographie des tâches réelles, le tri en cinq issues (éliminer, simplifier d'abord, automatiser, déléguer à l'IA, garder) et un portefeuille de cas d'usage classés, avec la décision : quels cas creuser. Sur proposition, deux livrables facultatifs suivent : un ordre de grandeur des gains et des coûts des cas à creuser, puis une feuille de route du portefeuille.",
+      "fichier": "02-portefeuille.md",
+      "competences": [
+        {
+          "nom": "automatiser-son-entreprise:decouvrir-cas-usage",
+          "role": "par défaut",
+          "pourquoi": "Comble un vide : aucune compétence publique ne cartographie les tâches réelles d'une équipe, ne les trie en cinq issues (éliminer, simplifier d'abord, automatiser, déléguer à l'IA, garder) ni ne rend un portefeuille de cas d'usage IA classés ; les compétences de brainstorming cherchent des idées sans partir du travail existant. C'est l'étape propriétaire de la porte découverte du pack."
+        }
+      ],
+      "regle": "Deux portes d'entrée, un seul test : si le processus se nomme en une phrase, on saute cette étape (elle s'inscrit « sans objet » au journal) et chaque besoin entre par le cadrage ; sinon on découvre d'abord, puis chaque cas retenu repart par le cadrage. En cas de doute, la découverte commence court et rend la main dès qu'un cas clair apparaît. Le fichier de l'étape est 02-portefeuille.md, écrit après 00-contexte.md et 01-cartographie-taches.md. Sur proposition, deux fichiers facultatifs le suivent : 03-chiffrage.md, l'ordre de grandeur des seuls cas à creuser (compétence de l'étape 7), et 04-feuille-de-route.md, la feuille de route du portefeuille (compétence de l'étape 8). Sans consultant dans la conversation, la découverte finit par dix cas au plus, classés par rentabilité, ceux qu'un workflow existant couvre déjà et ceux qui sont propres à l'entreprise, puis trois propositions : la personne en choisit un, et ce cas ne commence qu'une fois l'accès ouvert.",
+      "cas": [
+        "identifier-et-prioriser-les-cas-d-automatisation-utiles"
+      ],
+      "taches": [
+        {
+          "slug": "trouver-des-modeles-d-automatisation",
+          "titre": "Trouver des modèles d'automatisation",
+          "competences": [
+            {
+              "nom": "hunting-automation-resources",
+              "role": "par défaut",
+              "pourquoi": "Comble un vide : aucune compétence publique ne cherche des modèles d'automatisations et de consignes dans des sources sûres. Compétence de projet, pensée pour NotebookLM et de qualité modeste : elle reste privée, hors pack public.",
+              "projet": "marketplace"
+            },
+            {
+              "nom": "anthropic-skills:deep-research",
+              "role": "autre choix",
+              "pourquoi": "Recherche à plusieurs sources avec rapport cité : pour trouver et comparer des modèles d'automatisations et de consignes sur des sources fiables. Intégrée à l'application Claude, sans dépôt public à installer.",
+              "source": "Anthropic (compétence intégrée à Claude)",
+              "maison": "poser-sa-strategie-marketing"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "comprendre-l-entreprise-vite",
+          "titre": "Comprendre l'entreprise avant de cartographier",
+          "competences": [
+            {
+              "nom": "bmad-market-research",
+              "role": "par défaut",
+              "pourquoi": "Recherche web citée sur le marché, le domaine et les concurrents : donne le contexte de l'entreprise et les pratiques de son secteur avant de cartographier ses tâches.",
+              "source": "BMAD, bmad-code-org/BMAD-METHOD",
+              "maison": "cadrer-un-chantier"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:mckinsey-research-methodology",
+              "role": "autre choix",
+              "pourquoi": "Pour comprendre une entreprise vite : lire ses documents publics d'un oeil critique, repérer les chiffres qui détonnent, chercher les meilleures pratiques de son secteur. Écrite en chinois, tirée d'un livre.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:external-forces-analysis",
+              "role": "autre choix",
+              "pourquoi": "À prendre au démarrage de mission pour lire l'environnement externe du client, en complément de la recherche de marché par défaut qui reste centrée sur le marché. En anglais.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "trouver-et-ordonner-les-cas-en-seance",
+          "titre": "Trouver et ordonner les cas d'usage en séance",
+          "competences": [
+            {
+              "nom": "bmad-brainstorming",
+              "role": "par défaut",
+              "pourquoi": "Des techniques de créativité animées en séance, pour faire sortir des cas d'usage auxquels l'équipe n'aurait pas pensé (huit références).",
+              "source": "BMAD, bmad-code-org/BMAD-METHOD",
+              "maison": "cadrer-un-chantier"
+            },
+            {
+              "nom": "product-management:product-brainstorming",
+              "role": "autre choix",
+              "pourquoi": "Un partenaire de réflexion d'Anthropic pour explorer le problème et mettre les hypothèses à l'épreuve (comment pourrait-on, tâches à accomplir) avant de retenir un cas.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins"
+            },
+            {
+              "nom": "product-management:roadmap-update",
+              "role": "autre choix",
+              "pourquoi": "Pour ordonner les cas retenus : valeur contre effort, RICE ou ICE, puis maintenant, ensuite, plus tard.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "ameliorer-le-parcours-client"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:impact-speed-prioritization-matrix",
+              "role": "autre choix",
+              "pourquoi": "Pour ordonner les cas retenus sur une grille impact contre rapidité : les gains rapides d'abord, les gros chantiers ensuite, quand les moyens du client sont limités.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            }
+          ],
+          "reserve": []
+        }
+      ],
+      "departement": "Trouver"
+    },
+    {
+      "n": 2,
+      "slug": "cadrer",
+      "titre": "Cadrer le besoin",
+      "rend": "Une fiche besoin courte et validée : le vrai problème, la décision à prendre, le périmètre, les contraintes, les critères de succès, et le nom du dossier du cas.",
+      "fichier": "10-besoin.md",
+      "competences": [
+        {
+          "nom": "agent-skills:interview-me",
+          "role": "par défaut",
+          "pourquoi": "Elle mène l'interview une question à la fois jusqu'à environ 95 % de confiance sur le besoin réel : elle reformule « on veut un chatbot » en problème avant toute solution.",
+          "source": "Addy Osmani, addyosmani/agent-skills",
+          "maison": "cadrer-un-chantier"
+        },
+        {
+          "nom": "bmad-product-brief",
+          "role": "autre choix",
+          "pourquoi": "Quand le besoin devient un produit logiciel suivi : la note de cadrage du produit (pour qui, quel enjeu), relue avant de la figer.",
+          "source": "BMAD, bmad-code-org/BMAD-METHOD",
+          "maison": "creer-une-app"
+        },
+        {
+          "nom": "automatiser-son-entreprise:cadrer-besoin",
+          "role": "autre choix",
+          "pourquoi": "Produit le fichier d'état numéroté de la mission (10-besoin.md) : la fiche courte validée (décision, périmètre, contraintes, critères de succès) et le nom unique du dossier du cas que toutes les étapes suivantes reprennent ; aucune compétence publique ne rend cette fiche."
+        }
+      ],
+      "regle": "On ne cherche pas de solution avant que le demandeur ait validé la fiche. Un cas porte un seul nom, fixé ici une fois (le dossier `mission/cas-<nom>/`). Les questions sortent de la base du pack : on lit d'abord ce qui existe, on ne pose que ce qui manque, et le consultant y range ensuite ce qui manquait. Un objectif qui relève d'un sujet de la base se prépare avec les questions de ce seul sujet.",
+      "cas": [],
+      "taches": [
+        {
+          "slug": "mener-l-entretien",
+          "titre": "Mener l'entretien par écrit, sans le consultant",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:mener-entretien-ia",
+              "role": "par défaut",
+              "pourquoi": "Comble un vide : aucune compétence publique ne mène un entretien écrit à distance en l'absence du consultant (ou par l'agent en ligne du site), avec la base de questions par sujet, et ne rend une note contrôlée à verser au dossier ; interview-me interroge la personne en direct dans la session."
+            },
+            {
+              "nom": "product-management:synthesize-research",
+              "role": "autre choix",
+              "pourquoi": "Pour exploiter les comptes rendus d'entretien : thèmes, citations, classement par fréquence et par impact.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "ameliorer-le-parcours-client"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:expert-interviewing-mckinsey",
+              "role": "autre choix",
+              "pourquoi": "Pour un entretien mené en direct avec quelqu'un qui répond « je ne sais pas » : le faire soutenir par son supérieur, venir à deux, écouter sans guider.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "structurer-le-probleme",
+          "titre": "Structurer le problème",
+          "competences": [
+            {
+              "nom": "agent-skills:idea-refine",
+              "role": "par défaut",
+              "pourquoi": "Elle affine une idée floue par pensée divergente puis convergente et met ses hypothèses à l'épreuve : sert à valider ou redéfinir le problème avant d'agir.",
+              "source": "Addy Osmani, addyosmani/agent-skills",
+              "maison": "cadrer-un-chantier"
+            },
+            {
+              "nom": "router-decider-une-strategie",
+              "role": "autre choix",
+              "pourquoi": "Comble un vide : aucune compétence publique ne cadre une décision de stratégie (question nette, structure sans recouvrement, hypothèses explicites). Le groupe est rangé dans le pack décider une stratégie : on le cite, on ne le recopie pas.",
+              "maison": "cadrer-un-chantier"
+            },
+            {
+              "nom": "management-consulting",
+              "role": "autre choix",
+              "pourquoi": "Quand le besoin est plus stratégique que d'un seul processus : trois niveaux d'effort (réfléchir à voix haute, cas complet, livrable pour un comité), quarante-deux cadres et la règle de ne pas en appliquer un par réflexe.",
+              "source": "gcamilo, gcamilo/management-consulting"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:mckinsey-problem-solving-methodology",
+              "role": "autre choix",
+              "pourquoi": "Quand la demande est floue ou que le client s'est déjà fait son diagnostic : suspendre l'action, valider ou redéfinir le problème, partir des faits plutôt que d'une conviction. Écrite en chinois.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            }
+          ],
+          "reserve": []
+        }
+      ],
+      "departement": "Comprendre"
+    },
+    {
+      "n": 3,
+      "slug": "diagnostiquer",
+      "titre": "Diagnostiquer le travail réel, puis écrire les exigences",
+      "rend": "Le processus actuel décrit et mesuré, ses goulets, ses causes sur lesquelles on peut agir, sa stabilité, et ce qu'on simplifie ou standardise avant toute automatisation. Puis les exigences : ce que le dispositif doit faire, numérotées, classées et testables, sans nommer de solution.",
+      "fichier": "20-diagnostic.md",
+      "competences": [
+        {
+          "nom": "automatiser-son-entreprise:auditer-processus",
+          "role": "par défaut : le diagnostic",
+          "pourquoi": "Comble un vide : aucune compétence publique ne mesure un processus, ne trie chacune de ses étapes en cinq issues (éliminer, simplifier d'abord, automatiser, déléguer à l'IA, garder) ni ne teste sa stabilité avant d'automatiser ; process-doc décrit et process-optimization améliore, sans cette mesure. Elle produit 20-diagnostic.md et empêche d'automatiser une mauvaise habitude."
+        },
+        {
+          "nom": "operations:process-doc",
+          "role": "par défaut : décrire le processus actuel",
+          "pourquoi": "Décrit un processus tel qu'il se fait vraiment : rôles (RACI), étapes, exceptions et cas limites ; elle sert la première moitié du diagnostic. Elle vit à l'étape des procédures du workflow « Recruter un collaborateur ».",
+          "source": "Anthropic, anthropics/knowledge-work-plugins",
+          "maison": "recruter"
+        },
+        {
+          "nom": "product-management:write-spec",
+          "role": "par défaut : les exigences",
+          "pourquoi": "Écrit les besoins depuis un énoncé de problème : objectifs, hors-périmètre, critères de succès et d'acceptation, sans imposer de solution.",
+          "source": "Anthropic, anthropics/knowledge-work-plugins",
+          "maison": "creer-une-app"
+        },
+        {
+          "nom": "automatiser-son-entreprise:rediger-cahier-des-charges",
+          "role": "autre choix",
+          "pourquoi": "Produit les fichiers d'état numérotés des exigences (30-exigences.md) puis de la spécification (60-specification.md), dans le modèle d'exigences du pack, et reçoit les annexes d'un audit CRM : aucune compétence publique ne tient ces deux modes du pack."
+        }
+      ],
+      "regle": "On mesure avant de décrire la cible, et un processus instable se stabilise avant de s'automatiser. Si le processus passe par un outil lisible, on lit d'abord ses traces, en lecture seule et sur une période nommée : l'entretien confirme ce qu'elles montrent et cherche le reste. Sans consultant dans la conversation, l'agent ne se connecte à aucun outil : il lit les documents que la personne joint. Le diagnostic validé, les exigences s'écrivent dans 30-exigences.md, sans nommer de solution avant de comparer des options : c'est le mode exigences de la compétence de rédaction, dont le mode spécification est repris à l'étape 8. L'étape n'est faite que quand les deux fichiers existent.",
+      "cas": [],
+      "taches": [
+        {
+          "slug": "auditer-un-crm",
+          "titre": "Auditer un CRM",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:auditer-crm",
+              "role": "par défaut",
+              "pourquoi": "Comble un vide : aucune compétence publique n'audite un CRM sur quatre volets (automatisations et intégrations, données, ventes, tableaux de bord) pour rendre, en lecture seule, un bilan priorisé en annexe du diagnostic, puis les annexes du cahier des charges d'une mise en place ou d'une refonte."
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "poser-le-contexte-de-donnees",
+          "titre": "Poser le contexte de données de l'entreprise",
+          "competences": [
+            {
+              "nom": "data:data-context-extractor",
+              "role": "par défaut",
+              "source": "Anthropic, anthropics/knowledge-work-plugins (36 000 étoiles, https://github.com/anthropics/knowledge-work-plugins)",
+              "pourquoi": "Écrit une fois le contexte de données de l'entreprise (tables, définitions, pièges) : les analyses et les requêtes qui suivent le relisent au lieu de le redécouvrir."
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "chercher-les-causes-qui-comptent",
+          "titre": "Chercher les causes qui comptent",
+          "competences": [
+            {
+              "nom": "data:analyze",
+              "role": "par défaut",
+              "pourquoi": "Cherche ce qui explique une tendance ou une baisse, compare des segments, puis valide avant de présenter : pour lire les relevés du processus.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins"
+            },
+            {
+              "nom": "data:statistical-analysis",
+              "role": "autre choix",
+              "pourquoi": "Tests d'hypothèse, corrélations et valeurs aberrantes, avec les pièges (une corrélation n'est pas une cause).",
+              "source": "Anthropic, anthropics/knowledge-work-plugins"
+            },
+            {
+              "nom": "data:explore-data",
+              "role": "autre choix",
+              "pourquoi": "Pour profiler un jeu de relevés avant de l'analyser : qualité, doublons, distributions, valeurs suspectes.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:hypothesis-driven-data-analysis",
+              "role": "autre choix",
+              "pourquoi": "Pour lire les relevés sans se fier aux corrélations : partir d'une hypothèse, vérifier le pourquoi avant d'agir sur ce que les données montrent. En anglais, avec exemples.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            }
+          ],
+          "reserve": [
+            "mckinsey-bcg-consulting:key-driver-analysis"
+          ]
+        }
+      ],
+      "departement": "Comprendre"
+    },
+    {
+      "n": 4,
+      "slug": "optimiser-le-processus",
+      "titre": "Optimiser le processus",
+      "rend": "Le processus simplifié avant toute spécification : les pertes repérées (attentes, reprises, étapes sans valeur, tâches manuelles), ce qu'on supprime, regroupe ou standardise, l'état cible et le gain chiffré par cycle.",
+      "fichier": "35-optimisation.md",
+      "competences": [
+        {
+          "nom": "operations:process-optimization",
+          "role": "par défaut",
+          "pourquoi": "Elle part du processus décrit à l'étape 3, repère les pertes (attentes, reprises, étapes sans valeur, tâches manuelles), dessine l'état cible et chiffre le gain par cycle : on automatise le processus simplifié, pas une mauvaise habitude. Très courte (1 Ko, sans références) : le gros du tri est déjà fait par l'audit de l'étape 3.",
+          "maison": "ameliorer-le-parcours-client",
+          "source": "Anthropic, anthropics/knowledge-work-plugins"
+        }
+      ],
+      "regle": "On optimise avant de spécifier : supprimer ce qui ne sert à rien, regrouper, standardiser, et seulement ensuite choisir ce qu'on automatise. On part du diagnostic et des relevés de l'étape 3 ; un gain chiffré dit s'il est relevé ou estimé. Si l'optimisation change le processus, les exigences de 30-exigences.md se relisent avant de comparer des options. Le résultat s'écrit dans 35-optimisation.md et sert de base aux options de l'étape 6.",
+      "cas": [],
+      "departement": "Comprendre",
+      "taches": [
+        {
+          "slug": "reperer-les-pertes-et-standardiser",
+          "titre": "Repérer les pertes et standardiser",
+          "competences": [
+            {
+              "nom": "operations:runbook",
+              "role": "par défaut",
+              "pourquoi": "Transforme le savoir-faire d'une personne en pas-à-pas exacts, avec dépannage et retour arrière : écrire pour que d'autres, ou un agent, puissent le faire, avant d'automatiser ou de déléguer.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "creer-un-agent-ia"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:process-standardization-for-leverage",
+              "role": "autre choix",
+              "pourquoi": "Avant d'automatiser ou de déléguer : écrire ce qui dépend du savoir-faire d'une personne pour que d'autres, ou un agent, puissent le faire.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            }
+          ],
+          "reserve": []
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "strategie-d-automatisation",
+      "titre": "Choisir la stratégie d'automatisation",
+      "rend": "Le verdict sur le fond (faut-il automatiser, standardiser d'abord, assister l'humain ou ne rien construire), le type de solution et la plateforme, avec le contre-argument et la condition d'arrêt.",
+      "fichier": "40-solutions.md",
+      "competences": [
+        {
+          "nom": "automatiser-son-entreprise:concevoir-solution",
+          "role": "par défaut",
+          "pourquoi": "Comble un vide : aucune compétence publique ne tranche « faut-il automatiser, quel type de solution, quelle plateforme » puis ne compare des options sur une matrice (dont ne rien construire et les outils déjà en place) en recommandant avec contre-argument, condition d'arrêt et repli."
+        }
+      ],
+      "regle": "Ne rien construire est une option à part entière, et la plus simple qui tienne gagne. Une solution part de l'automatisation : les règles stables d'abord, l'IA là où il faut comprendre, classer ou rédiger. L'IA augmente l'automatisation et l'humain, et un geste à risque garde une validation humaine. Prix et capacités des plateformes se revérifient le jour même. Cette étape ne pose que les trois décisions de stratégie dans 40-strategie.md (faire ou non, type de solution, plateforme) ; l'étape 6 déroule le reste de la compétence et écrit 40-solutions.md, où la stratégie est reprise en tête.",
+      "cas": [],
+      "taches": [
+        {
+          "slug": "arbitrer-la-plateforme",
+          "titre": "Arbitrer la plateforme",
+          "competences": [
+            {
+              "nom": "automation-strategy",
+              "role": "par défaut",
+              "pourquoi": "Comble un vide : aucun dépôt reconnu ne tranche d'automatiser ou non, d'acheter ou de construire, la plateforme, le compte Claude et la surface, ni le coût de maintien ; la plus proche est celle d'Eric Risco (non officielle), gardée par défaut faute de mieux. Capacités et prix se revérifient le jour même.",
+              "source": "Eric Risco, ericrisco/rsc-harness"
+            },
+            {
+              "nom": "claude-api",
+              "role": "autre choix",
+              "pourquoi": "Quand la plateforme retenue est l'API Claude : modèles, prix, agents, mise en cache ; capacités et prix à revérifier le jour même.",
+              "source": "Anthropic, anthropics/skills",
+              "maison": "creer-une-app"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "verifier-que-la-solution-est-a-portee",
+          "titre": "Vérifier que la solution est à la portée du client",
+          "competences": [
+            {
+              "nom": "operations:capacity-plan",
+              "role": "par défaut",
+              "pourquoi": "Mesure la charge et la capacité de l'équipe qui devra porter et maintenir la solution : dit si elle tient dans ses moyens.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "recruter"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:solution-feasibility-assessment",
+              "role": "autre choix",
+              "pourquoi": "Avant de recommander : vérifier que la solution est à la portée du client (ses forces, ses limites, ses blocages internes), quitte à choisir moins ambitieux. Écrite en chinois.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            }
+          ],
+          "reserve": []
+        }
+      ],
+      "departement": "Décider"
+    },
+    {
+      "n": 6,
+      "slug": "concevoir",
+      "titre": "Concevoir la solution et comparer les options",
+      "reprend": 5,
+      "rend": "Des options réellement différentes comparées sur une matrice (couverture des exigences, coûts, fiabilité, données, dépendance, délai), une recommandation et, si un logiciel du marché entre en jeu, ses risques et sa réversibilité.",
+      "fichier": "40-solutions.md",
+      "competences": [
+        {
+          "nom": "operations:vendor-review",
+          "role": "par défaut",
+          "pourquoi": "Compare des fournisseurs sur le coût complet, les risques, la continuité et la sortie : ce qu'il faut quand une option repose sur un logiciel du marché ; la comparaison des options elle-même reprend la compétence de l'étape 5.",
+          "source": "Anthropic, anthropics/knowledge-work-plugins"
+        }
+      ],
+      "regle": "On reprend la compétence de l'étape 5 pour la partie options : au moins une option sans construction et les outils déjà en place. La revue du fournisseur ne s'ouvre que si une option en dépend. Le résultat s'écrit dans 40-solutions.md.",
+      "cas": [
+        "definir-un-systeme-ia-deployable-et-gouverne"
+      ],
+      "ressources": [
+        {
+          "nom": "The Claude Operations Team, sept agents du premier email à la facture payée",
+          "auteur": "Anthony Whitaker",
+          "lien": "https://impartial-money-fa9.notion.site/The-Claude-Operations-Team-Seven-Agents-From-First-Email-to-Paid-Invoice-3eb9112c6a1f803da383dd9c8a821363",
+          "apporte": "Sept agents Claude autour d'un cerveau commun de fichiers (boîte partagée, devis, factures, relances) : un exemple concret d'équipe d'agents à comparer aux options.",
+          "recue_le": "2026-10-17",
+          "source": "SRC-034",
+          "publie": false
+        }
+      ],
+      "departement": "Décider",
+      "taches": [
+        {
+          "slug": "fixer-l-architecture-et-les-roles",
+          "titre": "Fixer l'architecture et les rôles",
+          "competences": [
+            {
+              "nom": "bmad-architecture",
+              "role": "par défaut",
+              "pourquoi": "Quand l'option est un système de plusieurs pièces : le court document des règles qui doivent rester vraies pour tout ce qu'on construira ensuite.",
+              "maison": "creer-une-app",
+              "source": "BMAD, bmad-code-org/BMAD-METHOD"
+            },
+            {
+              "nom": "engineering:system-design",
+              "role": "autre choix",
+              "pourquoi": "Pour concevoir le système : services, frontières, modèle de données.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "ameliorer-un-systeme-ia"
+            },
+            {
+              "nom": "engineering:architecture",
+              "role": "autre choix",
+              "pourquoi": "Quand un seul choix d'architecture se pose : une décision courte, écrite avec ses options et sa raison, à garder au journal de la mission.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "creer-une-app"
+            },
+            {
+              "nom": "strategy-skills-for-claude:operating-model-design",
+              "role": "autre choix",
+              "pourquoi": "Pour dire qui fait quoi une fois la solution en place : rôles, droits de décision, validations humaines, rythme de travail. Courte : un canevas, pas un guide.",
+              "source": "aapersh, aapersh/strategy-skills-for-claude"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "presenter-la-recommandation",
+          "titre": "Présenter la recommandation",
+          "competences": [
+            {
+              "nom": "product-management:stakeholder-update",
+              "role": "par défaut",
+              "pourquoi": "Adapte le message à l'auditoire (synthèse pour dirigeants, détail, client) : convient à une recommandation en conclusion d'abord ou en histoire.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "organiser-sa-force-de-vente"
+            },
+            {
+              "nom": "anthropic-skills:pptx",
+              "role": "autre choix",
+              "pourquoi": "Pour produire le diaporama de la recommandation.",
+              "source": "Anthropic, anthropics/skills",
+              "maison": "poser-sa-strategie-marketing"
+            },
+            {
+              "nom": "small-business:proposal-builder",
+              "role": "autre choix",
+              "pourquoi": "Pour une proposition chiffrée tirée d'un échange de découverte.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "conclure-une-vente"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:consulting-proposal-structures",
+              "role": "autre choix",
+              "pourquoi": "Pour présenter la recommandation : choisir entre le plan « conclusion d'abord » et le plan « histoire » selon le public et le temps dont on dispose. En anglais, avec exemples.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            }
+          ],
+          "reserve": []
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "slug": "chiffrer",
+      "titre": "Chiffrer la rentabilité",
+      "rend": "Le business case en trois scénarios : gains, coûts, maintenance, délai de retour, hypothèses visibles.",
+      "fichier": "50-rentabilite.md",
+      "competences": [
+        {
+          "nom": "automatiser-son-entreprise:chiffrer-rentabilite",
+          "role": "par défaut",
+          "pourquoi": "Comble un vide : aucune compétence publique ne chiffre le gain attendu d'une automatisation en trois scénarios, hypothèses visibles, maintenance comprise, selon le critère d'investissement de l'entreprise ; les compétences de finance et de données analysent des chiffres déjà observés, pas un gain à venir. Son ordre de grandeur sert aussi à classer un portefeuille."
+        }
+      ],
+      "regle": "Un gain ne se promet pas sans mesure de départ. Les hypothèses sont écrites et chaque chiffre dit s'il est estimé ou relevé. Sans consultant dans la conversation, un consultant relit ce chiffrage avant que la personne le valide.",
+      "cas": [
+        "evaluer-le-benefice-les-couts-et-les-risques-d-un-scenario-ia"
+      ],
+      "ecartees": [
+        {
+          "nom": "rentabilite-ciblage",
+          "raison": "Elle chiffre une mission de ciblage B2B (crédits de données, TJM, commission), pas un projet d'IA : le business case d'une solution se chiffre avec automatiser-son-entreprise:chiffrer-rentabilite."
+        }
+      ],
+      "departement": "Décider",
+      "taches": [
+        {
+          "slug": "tester-les-hypotheses-du-gain",
+          "titre": "Tester les hypothèses du gain",
+          "competences": [
+            {
+              "nom": "agent-skills:doubt-driven-development",
+              "role": "par défaut",
+              "pourquoi": "Soumet chaque hypothèse non triviale à une contre-expertise à contexte neuf, orientée pour la réfuter : ce qu'il faut pour un gain promis.",
+              "source": "Addy Osmani, addyosmani/agent-skills",
+              "maison": "creer-un-agent-ia"
+            },
+            {
+              "nom": "data:validate-data",
+              "role": "autre choix",
+              "pourquoi": "Contrôle la méthode, l'exactitude et les biais d'une analyse avant de la partager.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins"
+            },
+            {
+              "nom": "strategy-skills-for-claude:assumption-audit",
+              "role": "autre choix",
+              "pourquoi": "Pour repérer les hypothèses qui portent le gain, noter la solidité de la preuve de chacune et transformer les plus fragiles en vérifications. Courte.",
+              "source": "aapersh, aapersh/strategy-skills-for-claude"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "montrer-le-gain-en-cascade",
+          "titre": "Montrer le gain en cascade",
+          "competences": [
+            {
+              "nom": "data:create-viz",
+              "role": "par défaut",
+              "pourquoi": "Crée un graphique de qualité publication et choisit le bon type (la cascade comprise) à partir d'un tableau de chiffres.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins"
+            },
+            {
+              "nom": "data:data-visualization",
+              "role": "autre choix",
+              "pourquoi": "Principes de visualisation (accessibilité, couleurs) avec Python, pour un graphique de gain lisible.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:waterfall-chart-visualization",
+              "role": "autre choix",
+              "pourquoi": "Pour montrer le gain en cascade, du coût actuel au coût cible, terme par terme. Écrite en chinois.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            }
+          ],
+          "reserve": []
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "slug": "specifier-et-planifier",
+      "titre": "Spécifier et planifier",
+      "reprend": 3,
+      "rend": "La spécification de l'option retenue (étapes, données, erreurs, tests, porte et pilote, indicateurs), et le plan de déploiement soumis à un pré-mortem.",
+      "fichier": "60-specification.md",
+      "competences": [
+        {
+          "nom": "agent-skills:spec-driven-development",
+          "role": "par défaut : la spécification",
+          "pourquoi": "Rédige la spécification avant le code : objectifs, périmètre, critères ; sert la spécification de l'option retenue.",
+          "source": "Addy Osmani, addyosmani/agent-skills",
+          "maison": "creer-une-app"
+        },
+        {
+          "nom": "automatiser-son-entreprise:planifier-deploiement",
+          "role": "par défaut : le plan",
+          "pourquoi": "Comble un vide : aucune compétence publique ne rend un plan de déploiement d'une solution IA en lots courts avec porte, pilote, recette, adoption et mesure, ni une feuille de route de portefeuille ; planning-and-task-breakdown découpe du code et roadmap-update tient une feuille de route produit. Elle soumet le plan à un pré-mortem avant de s'engager."
+        },
+        {
+          "nom": "bmad-prd",
+          "role": "autre choix",
+          "pourquoi": "Quand la solution devient un produit logiciel suivi : un cahier des charges produit pensé avec le décideur (pour qui, quel enjeu), relu avant de le figer. Il vit à l'étape d'écriture du produit du workflow « Créer une app » (`/router-creer-une-app`).",
+          "source": "BMAD, bmad-code-org/BMAD-METHOD",
+          "maison": "creer-une-app"
+        }
+      ],
+      "regle": "On reprend la compétence de rédaction de l'étape 3, en mode spécification, pour l'option retenue (60-specification.md), après le chiffrage ; le plan de déploiement suit dans 70-plan.md et s'écrit avant toute construction. La spécification dit les cas de panne, les contrats d'entrée et de sortie et les cas de refus. Sans consultant dans la conversation, un consultant relit la spécification et le plan avant que la personne les valide, et le parcours s'arrête ici : construire, tester, mettre en service et mesurer ne se font pas dans ce mode. L'étape n'est faite que quand les deux fichiers existent.",
+      "cas": [
+        "formaliser-un-besoin-produit-en-specifications-testables"
+      ],
+      "taches": [
+        {
+          "slug": "evaluer-les-risques",
+          "titre": "Évaluer les risques",
+          "competences": [
+            {
+              "nom": "operations:risk-assessment",
+              "role": "autre choix",
+              "pourquoi": "Registre de risques priorisé avec mesures pour un projet ; très courte (1 Ko), à compléter par le pré-mortem et le suivi de conformité ci-après.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins"
+            },
+            {
+              "nom": "operations:compliance-tracking",
+              "role": "autre choix",
+              "pourquoi": "Pour le volet conformité : suivre les exigences (RGPD, ISO 27001) et la préparation d'audit.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "organiser-sa-force-de-vente"
+            },
+            {
+              "nom": "challenge-premortem",
+              "role": "autre choix",
+              "pourquoi": "Comble un vide : aucune compétence publique ne rend le verdict d'un pré-mortem (méthode de Klein) avant de s'engager : pivoter, durcir ou engager. Maison, pas encore de version publique.",
+              "maison": "cadrer-un-chantier"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "preparer-l-adoption",
+          "titre": "Préparer l'adoption",
+          "competences": [
+            {
+              "nom": "operations:change-request",
+              "role": "par défaut",
+              "pourquoi": "Pour le volet adoption du plan : la demande de changement avec ses impacts, sa communication, ses approbations et le retour arrière.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "organiser-sa-force-de-vente"
+            },
+            {
+              "nom": "champion-kit:climb",
+              "role": "autre choix",
+              "pourquoi": "Porte du kit des champions d'Anthropic : faire adopter l'outil par des relais dans les équipes ; il vit au workflow « Implémenter l'IA en entreprise » (étape 4).",
+              "source": "Anthropic, anthropics/claude-plugins-official",
+              "maison": "implementer-l-ia-en-entreprise"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:implementation-scaling-motivation-strategy",
+              "role": "autre choix",
+              "pourquoi": "À prendre pour préparer comment la solution s'étend dans l'entreprise et quel ressort tient dans la durée, là où change-request cadre surtout la demande de modification. En anglais.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "decouper-en-lots-pour-construire",
+          "titre": "Découper en lots pour construire",
+          "competences": [
+            {
+              "nom": "bmad-create-epics-and-stories",
+              "role": "par défaut",
+              "pourquoi": "Quand la solution est un logiciel à écrire : découper les besoins en lots et en histoires prêtes à construire.",
+              "source": "BMAD, bmad-code-org/BMAD-METHOD",
+              "maison": "construire"
+            },
+            {
+              "nom": "agent-skills:planning-and-task-breakdown",
+              "role": "autre choix",
+              "pourquoi": "Découpe un travail en tâches ordonnées et vérifiables.",
+              "source": "Addy Osmani, addyosmani/agent-skills",
+              "maison": "cadrer-un-chantier"
+            },
+            {
+              "nom": "superpowers:writing-plans",
+              "role": "autre choix",
+              "pourquoi": "Écrit un plan d'exécution pas à pas depuis une spécification.",
+              "source": "Jesse Vincent, obra/superpowers",
+              "maison": "construire"
+            },
+            {
+              "nom": "product-management:sprint-planning",
+              "role": "autre choix",
+              "pourquoi": "Pour cadrer un lot : capacité, objectifs, priorités.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "construire"
+            }
+          ],
+          "reserve": []
+        }
+      ],
+      "departement": "Décider"
+    },
+    {
+      "n": 9,
+      "slug": "mesurer-le-gain",
+      "titre": "Mesurer le gain",
+      "rend": "Le gain observé sur relevés réels (jamais déclaré avant), comparé à la mesure de départ et au business case ; les coûts réels, l'adoption active, les incidents et de vrais cas lus ; puis la décision (continuer, corriger, étendre ou arrêter) et ce que la mesure change pour le portefeuille.",
+      "fichier": "95-mesure.md",
+      "competences": [
+        {
+          "nom": "automatiser-son-entreprise:mesurer-gains",
+          "role": "par défaut",
+          "pourquoi": "Comble un vide : aucune compétence publique ne compare des relevés réels à la mesure de départ et au business case, ne lit de vrais cas (les échecs silencieux comptent) ni ne refuse de déclarer un gain non relevé ; metrics-review revoit des indicateurs produit face à des cibles, sans cette discipline. C'est le seul endroit où un gain devient un fait."
+        },
+        {
+          "nom": "data:build-dashboard",
+          "role": "autre choix",
+          "pourquoi": "Un tableau de suivi interactif et partageable pour suivre le gain dans le temps.",
+          "source": "Anthropic, anthropics/knowledge-work-plugins",
+          "maison": "creer-un-agent-ia"
+        }
+      ],
+      "humaine": "Le client dépose ses relevés et le décideur tranche entre continuer, corriger, étendre et arrêter ; la compétence propose, elle ne décide pas à sa place.",
+      "regle": "La mesure s'ouvre quand `90-mise-en-service.md` est validé au journal et la bascule inscrite ; sans lui, la solution n'est pas en service. La première version est la demande de relevés : le pack ne collecte rien et n'installe aucun compteur, donc rien n'est observé sans un relevé daté du client. Ensuite vient une version par revue. On compare des périodes comparables, avec le temps humain complet et les coûts réels : les traces d'un outil disent que ça tourne, pas que ça rapporte. L'estimation de `50-rentabilite.md` reste intacte, le réel s'écrit à côté, dans `95-mesure.md`. En parcours court d'un assistant IA, la mesure de départ et les indicateurs sont en rubrique 8 de `90-mise-en-service/assistant-ia.md`. La décision est l'une de : continuer, corriger, étendre, arrêter. Avec « corriger », le cas reste ouvert et la revue suivante est datée au journal ; le cas se clôt à la décision en régime établi, sur un arrêt, ou si le client renonce aux relevés. La mesure remonte au portefeuille. Une correction, une extension ou un retrait sur un outil réel passe par la mise en service du pack Créer un agent IA.",
+      "cas": [],
+      "taches": [
+        {
+          "slug": "choisir-les-indicateurs",
+          "titre": "Compléter les indicateurs à suivre",
+          "competences": [
+            {
+              "nom": "product-management:metrics-review",
+              "role": "par défaut",
+              "pourquoi": "Hiérarchie d'indicateurs, cibles et rythme de revue : complète les indicateurs de la spécification (60, rubrique 14) quand ils sont maigres.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "poser-sa-strategie-marketing"
+            },
+            {
+              "nom": "agent-skills:observability-and-instrumentation",
+              "role": "autre choix",
+              "pourquoi": "Instrumenter pour que le comportement soit visible : journaux, métriques, traces.",
+              "source": "Addy Osmani, addyosmani/agent-skills",
+              "maison": "creer-un-agent-ia"
+            },
+            {
+              "nom": "strategy-skills-for-claude:kpi-architect",
+              "role": "autre choix",
+              "pourquoi": "Quand les indicateurs de la spécification (60, rubrique 14) sont trop maigres pour suivre la décision : avancés et retardés, un responsable chacun, un rythme de revue. Un seuil ajouté se corrige dans 60, par version datée. Courte : un canevas, pas un guide.",
+              "source": "aapersh, aapersh/strategy-skills-for-claude"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "faire-les-releves",
+          "titre": "Faire les relevés",
+          "competences": [
+            {
+              "nom": "querying-posthog-data",
+              "role": "par défaut",
+              "pourquoi": "Quand l'entreprise suit son produit dans PostHog : calcule usages et métriques pour les relevés de la mesure (éditeur officiel).",
+              "source": "PostHog, PostHog/skills"
+            },
+            {
+              "nom": "logfire-query",
+              "role": "autre choix",
+              "pourquoi": "Quand l'agent est suivi par Logfire : lit erreurs, coûts, durées et tendances (éditeur officiel).",
+              "source": "Pydantic, pydantic/skills"
+            },
+            {
+              "nom": "data:sql-queries",
+              "role": "autre choix",
+              "pourquoi": "Pour des relevés depuis un entrepôt ou une base : du SQL correct et performant.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "reperer-les-echecs-silencieux",
+          "titre": "Repérer les échecs silencieux",
+          "competences": [
+            {
+              "nom": "exploring-ai-failures",
+              "role": "par défaut",
+              "pourquoi": "Repère dans les traces de PostHog les réponses d'IA qui échouent sans déclencher d'alerte (éditeur officiel).",
+              "source": "PostHog, PostHog/skills"
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "faire-tenir-le-gain",
+          "titre": "Faire tenir le gain dans la durée",
+          "competences": [
+            {
+              "nom": "operations:status-report",
+              "role": "par défaut",
+              "pourquoi": "Rapport récurrent avec indicateurs, risques et actions : garde le gain visible auprès de la direction.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "organiser-sa-force-de-vente"
+            },
+            {
+              "nom": "small-business:report-builder",
+              "role": "autre choix",
+              "pourquoi": "Rapport récurrent reproductible depuis les sources branchées.",
+              "source": "Anthropic, anthropics/knowledge-work-plugins",
+              "maison": "faire-tourner-les-operations"
+            },
+            {
+              "nom": "strategy-skills-for-claude:value-realization",
+              "role": "autre choix",
+              "pourquoi": "Pour que le gain tienne : qui le suit, comment il se mesure, comment on le capte après la mise en service. Courte.",
+              "source": "aapersh, aapersh/strategy-skills-for-claude"
+            }
+          ],
+          "reserve": []
+        }
+      ],
+      "departement": "Mesurer"
+    }
+  ],
+  "agents": [
+    {
+      "slug": "releve-du-gain-chez-le-client",
+      "titre": "Relevé du gain chez le client",
+      "quand": "chaque mois après la mise en service",
+      "rend": "Le gain mesuré contre l'hypothèse de départ, avec l'écart et sa cause probable.",
+      "etat": "en pause",
+      "contrat": "routine/references/releve-du-gain-chez-le-client.md"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "format": "workflow-v1",
+  "slug": "faire-tourner-les-operations",
+  "titre": "Faire tourner les opérations : un cerveau commun, puis trois semaines de mise en service",
+  "resume": "Une mise en service progressive des opérations en six étapes : poser un dossier commun que chaque agent lit d'abord, ouvrir et fermer la journée, trier la boîte mail partagée, sortir le rapport du lundi, préparer la saisie des commandes, puis les devis. Les agents rédigent, vérifient et signalent ; une personne envoie et saisit, et rien ne part vers un client sans sa validation.",
+  "metiers": [
+    "operations"
+  ],
+  "commande": "/automatiser-son-entreprise:faire-tourner-les-operations",
+  "dossier_etat": "ops-brain/etat/",
+  "etapes": [
+    {
+      "n": 1,
+      "slug": "cerveau",
+      "titre": "Poser le cerveau commun",
+      "rend": "Les cinq fichiers de base (company.md, people.md, customers.md, prices.md, rules.md), dix lignes au plus par rubrique, et les règles validées par la personne qui s'occupe de l'informatique avant tout branchement de la boîte mail.",
+      "fichier": "01-cerveau.md",
+      "regle": "Une seule validation, ici : les règles. Avant de brancher la boîte mail partagée, la personne qui s'occupe de l'informatique (ou le prestataire) lit les règles et les réglages de données ; sa validation s'écrit en tête de `01-cerveau.md` (« Validé le AAAA-MM-JJ par <fonction> ») et au journal ; sans elle, l'étape reste en attente et rien n'est branché. Selon Anthony Whitaker, les offres Team ou Enterprise de Claude sont conseillées parce que l'administrateur de l'entreprise y règle les données : à vérifier auprès d'Anthropic et de l'informatique pour l'offre réellement utilisée. Les e-mails de clients contiennent des données personnelles : le RGPD s'applique aux traitements d'un établissement situé dans l'Union européenne (CNIL, https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1#Article3, ouvert le 08/11/2026) ; l'information des personnes, le contrat avec le fournisseur de l'outil et la durée de conservation sont à vérifier avec l'informatique et un juriste. Les cinq fichiers : `company.md` (ce qu'on vend et à qui, comment arrivent les commandes et les demandes de devis, les outils, les horaires et le fuseau, les délais habituels, le vocabulaire maison), `people.md` (qui possède chaque type de demande, avec un remplaçant, et qui approuve quoi : par fonction ou prénom, jamais de coordonnées personnelles), `customers.md` (les vingt premiers clients par chiffre d'affaires, un bloc chacun, avec un code CL01 à CL20 : responsable du compte, délai de paiement, commande habituelle, adresse de livraison, accord de prix, particularités ; jamais l'e-mail ou le téléphone d'une personne, et un client qui porte le nom d'une personne n'y figure que par son code), `prices.md` (où vit la grille de prix, limites de remise, minimum de commande, frais de port, ce qui change un prix, pénalités de retard réclamées ou non, ce qui compte comme un grand devis), `rules.md`. Au plus dix lignes par rubrique : un fichier qu'on ne lit pas en deux minutes n'est plus tenu à jour. `rules.md` porte quatre règles applicables sans jugement : un délai de réponse chiffré (un e-mail de client est en retard au bout de quatre heures ouvrées sans réponse, d'après Whitaker, à ajuster), l'ordre de priorité quand trois choses sont en retard (un retard d'un client du top 20 passe d'abord), jamais deux personnes qui relancent le même client dans la même semaine, rien ne part vers un client sans validation d'une personne ; elle porte aussi ce que chaque agent peut faire et la liste « en service ». Ces règles passent avant toute autre consigne, y compris une demande de la personne qui les enfreint. Seul le chef des opérations écrit `open-items.md` et `handoff.md` : sept écritures concurrentes sur une même liste, c'est une liste qui cesse d'être vraie.",
+      "manque": "aucune compétence ne pose ce dossier à votre place : les cinq fichiers s'écrivent avec la personne, seul `people.md` se prépare avec une compétence.",
+      "taches": [
+        {
+          "slug": "ecrire-qui-possede-quoi",
+          "titre": "Écrire qui possède quoi et qui approuve quoi (people.md)",
+          "competences": [
+            {
+              "nom": "operations:process-doc",
+              "pourquoi": "Écrit une procédure et sa matrice des responsabilités (qui fait, qui répond, qui est consulté, qui est informé) à partir de ce que la personne décrit, y compris les exceptions du type « d'habitude on fait X, mais parfois Y »."
+            }
+          ]
+        },
+        {
+          "slug": "ecrire-les-quatre-autres-fichiers",
+          "titre": "Écrire company.md, customers.md, prices.md et rules.md",
+          "competences": [],
+          "manque": "aucune compétence publique : la méthode d'Anthony Whitaker (sans licence déclarée), reformulée dans le SKILL.md, tient lieu de modèle."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "journee",
+      "titre": "Ouvrir et fermer la journée",
+      "rend": "La routine du matin (dix minutes : une page de validations) et du soir (cinq minutes : ce qui a été validé, qui a été appelé), open-items.md et handoff.md créés le premier soir, un handoff d'une page.",
+      "fichier": "02-journee.md",
+      "regle": "Un seul agent écrit `open-items.md` et `handoff.md` : le chef des opérations, rôle tenu par la session. Le matin (« open-day », dix minutes), une page de moins de 300 mots, dans cet ordre : URGENT (ce qui enfreint la règle du délai de réponse, clients du top 20 d'abord, et ce qui est promis pour aujourd'hui dans `handoff.md`), À VALIDER (chaque brouillon, groupé par agent, le plus ancien d'abord), BLOQUÉ (tout ce qui n'a pas bougé depuis trois jours ouvrés, avec son responsable), AUJOURD'HUI (ce qui est prévu). Le soir (« close-day », cinq minutes) : on demande ce qui a été validé, modifié ou refusé ; on met à jour `open-items.md` (nouveaux points, points clos, chaque message approuvé vers un client ou un fournisseur avec sa date, chaque appel que la personne dit à voix haute) ; on réécrit `handoff.md` pour le lendemain ; si un agent a enfreint une règle, ou failli, on propose la ligne à ajouter à `rules.md` sans l'ajouter soi-même. Le handoff ne dépasse pas une page : ce qui n'a pas bougé depuis une semaine passe dans `open-items.md`. Sauter le soir, c'est repartir le lendemain sans trace de ce qui a été validé. Le premier soir crée les deux fichiers. Les relances d'impayés et le contrôle des factures fournisseurs ne se recopient pas ici : `/automatiser-son-entreprise:tenir-ses-finances` en est la maison, et le chef des opérations y lit la dernière relance au registre avant d'inscrire une ligne. Un agent n'est appelé que s'il figure dans la liste « en service » de `rules.md`. L'étape reste en attente tant que le premier soir n'a pas eu lieu avec les réponses de la personne.",
+      "manque": "aucune compétence ne tient le handoff : c'est la session qui tient les deux fichiers, d'après la méthode du SKILL.md. Elle ne sait que ce qui lui est dit : un appel dont personne ne parle le soir n'existe pas.",
+      "taches": [
+        {
+          "slug": "ecrire-la-routine",
+          "titre": "Écrire la routine du matin et du soir comme une procédure",
+          "competences": [
+            {
+              "nom": "operations:runbook",
+              "pourquoi": "Écrit une tâche récurrente en étapes exactes, avec ce qu'on doit constater, ce qu'on fait si ça échoue, la façon de revenir en arrière et à qui s'adresser : sert à ce qu'une autre personne tienne la routine un jour d'absence."
+            }
+          ]
+        },
+        {
+          "slug": "tenir-open-items-et-handoff",
+          "titre": "Tenir open-items.md et handoff.md",
+          "competences": [],
+          "manque": "méthode d'Anthony Whitaker (le « Head of Operations »), reformulée : aucune compétence à installer pour ce geste."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "accueil",
+      "titre": "Semaine 1, l'accueil de la boîte partagée",
+      "rend": "Chaque e-mail de la boîte partagée a un responsable dans l'heure ; rien d'un client du top 20 ne reste non vu ; une liste en retard, bientôt en retard et aiguillés ; la dizaine de corrections du jour notées.",
+      "fichier": "03-accueil.md",
+      "regle": "On juge sur le dernier message du fil, jamais sur son objet : un client qui répond dans un fil de mars pour une question d'aujourd'hui est aiguillé sur la question d'aujourd'hui. Chaque e-mail est classé (demande de devis, nouvelle commande, changement ou annulation, question de livraison, question de facture ou de paiement, facture fournisseur, réclamation, autre), reçoit son responsable depuis `people.md` (le responsable du compte si l'expéditeur est dans `customers.md` et que rien ne correspond), et la règle du délai de réponse se contrôle en heures ouvrées d'après `company.md`. Liste rendue : EN RETARD (clients du top 20 d'abord), BIENTÔT EN RETARD (plus de trois heures ouvrées sans réponse), AIGUILLÉS (une ligne : l'expéditeur, ce qu'il veut en huit mots, le responsable), POUR LES DEVIS, POUR LES COMMANDES. Hors des heures ouvrées, seuls les clients de `customers.md` sont signalés. Ce qu'on ne sait pas aiguiller va dans « pas sûr », avec la raison. On ne répond jamais. La première semaine, la personne corrige une dizaine d'aiguillages par jour ; le fichier de l'étape en garde le nombre et le type d'erreur, jamais le contenu des e-mails. `people.md` se met à jour le jour même d'un changement de rôle, pas dans le mois. Une facture fournisseur repérée se remet à `/automatiser-son-entreprise:tenir-ses-finances` (étape 3), une demande de support à `/automatiser-son-entreprise:traiter-les-demandes-clients`. Cette étape ne s'ouvre qu'une fois la boîte validée par l'informatique (étape 1) ; elle reste en attente tant que les cinq jours ouvrés de corrections ne sont pas écoulés et notés.",
+      "manque": "le délai de réponse par heure ouvrée et le responsable par type de demande : la compétence citée trie la boîte d'une personne, elle ne désigne pas de responsable et ne mesure aucun délai. L'aiguillage par `people.md` et la règle du délai se font à la main.",
+      "taches": [
+        {
+          "slug": "trier-la-boite",
+          "titre": "Trier la boîte et préparer les brouillons",
+          "competences": [
+            {
+              "nom": "small-business:inbox-manager",
+              "pourquoi": "Trie une boîte en trois paniers (ce qui demande une décision, brouillons prêts, traité), classe par conséquence plutôt que par heure d'arrivée, rédige des brouillons sans rien envoyer et remet factures, demandes et rendez-vous aux compétences qui en ont la charge. Pensée pour la boîte d'une seule personne : elle ne lit pas people.md."
+            }
+          ]
+        },
+        {
+          "slug": "aiguiller-et-mesurer-le-delai",
+          "titre": "Aiguiller chaque e-mail et contrôler le délai de réponse",
+          "competences": [],
+          "manque": "méthode du « Front Desk » d'Anthony Whitaker (sans licence déclarée), reformulée : aucune compétence à installer pour ce geste."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "slug": "rapport",
+      "titre": "Semaine 1, le rapport du lundi",
+      "rend": "Le rapport du lundi en une page, l'argent d'abord, avec la date de chaque export en tête, rangé dans reports/ ; les trois exports déposés le vendredi, datés dans leur nom.",
+      "fichier": "04-rapport.md",
+      "regle": "Trois exports déposés le vendredi dans `exports/`, la date dans le nom de fichier (par exemple balance-agee-2026-10-02.csv) : les commandes ouvertes avec leur date promise (logiciel de commandes), la balance âgée des clients (comptabilité), les devis ouverts avec leur valeur et leur date d'envoi (CRM ou là où vivent les devis). C'est dix minutes pour la personne qui tient la finance, et chaque chiffre du lundi en dépend. Une page, l'argent d'abord : trésorerie (total dû, part de plus de 45 jours, variation sur la semaine, cinq plus gros retards), commandes en retard sur la date promise (nombre, trois plus grosses), devis (valeur envoyée, valeur gagnée, grands devis ouverts de plus de 14 jours, « grand » étant défini dans `prices.md`), accueil (combien de fois la règle du délai a été enfreinte, pour quels clients), et tout point signalé par un agent encore ouvert après cinq jours ouvrés. Elle se termine par la décision que la direction doit prendre cette semaine et pourquoi elle ne peut pas attendre. Les dates des exports sont en tête ; un export manquant ou vieux de plus de 7 jours est dit et sa rubrique laissée de côté, on ne l'estime pas. Chaque chiffre a son calcul dans une courte annexe, et on n'explique pas une variation que les fichiers n'expliquent pas. Les tranches de retard et les relances ne se recalculent pas ici : elles relèvent de `/automatiser-son-entreprise:tenir-ses-finances`. Le rapport n'est à jour que si le dernier export l'est. L'étape reste en attente tant que les trois exports ne sont pas déposés.",
+      "manque": "aucune compétence ne lit seule les trois exports : la définition du rapport (les chiffres demandés, la règle des 7 jours, la décision finale) s'écrit une fois avec la compétence et se rejoue chaque lundi.",
+      "competences": [
+        {
+          "nom": "small-business:report-builder",
+          "role": "par défaut",
+          "pourquoi": "Transforme la description d'un rapport récurrent en rapport réel à partir d'exports CSV ou XLSX quand rien n'est branché, rend un résumé puis un classeur, enregistre la définition pour la rejouer chaque semaine et écrit « n/a » plutôt qu'un chiffre inventé."
+        },
+        {
+          "nom": "operations:status-report",
+          "role": "si la direction veut le format point d'avancement",
+          "pourquoi": "Met en page un point d'avancement pour la direction : indicateurs, risques, décisions à prendre, avec un état vert, orange ou rouge. Elle n'ouvre pas les exports : elle met en forme les chiffres du rapport."
+        },
+        {
+          "nom": "small-business:monday-brief",
+          "role": "en complément, si la comptabilité et l'agenda sont branchés",
+          "pourquoi": "Compose une page du lundi avec la trésorerie, les ventes, le pipeline et la semaine à venir, à partir des outils branchés ou de données déposées. D'après sa description, elle ne mesure ni les commandes en retard sur la date promise ni le délai de réponse de l'accueil : elle complète le rapport, elle ne le remplace pas."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "commandes",
+      "titre": "Semaine 2, la saisie des commandes",
+      "rend": "Chaque e-mail ou PDF de commande transformé en lignes qu'une personne vérifie puis saisit, avec les écarts de prix et de quantité signalés.",
+      "fichier": "05-commandes.md",
+      "regle": "Ne s'ouvre que lorsque la semaine 1 (accueil et rapport) est faite ou sautée au journal. Lire l'e-mail et chaque pièce jointe, scans compris, et relever le client, son numéro de commande, l'adresse de livraison, la date demandée et chaque ligne (référence, désignation, quantité, unité, prix donné). Signaler : une référence inconnue, un prix différent de la grille ou de l'accord du client, une quantité de plus du double ou de moins de la moitié de l'habituelle, une date demandée plus courte que le délai habituel, une adresse de livraison différente. Rendre un tableau qu'une personne saisit ligne par ligne, avec une colonne « signalements » ; une ligne sans écart dit « clair ». Les références et les quantités se recopient comme le client les a écrites, même quand elles paraissent fausses : la correction va dans la colonne « signalements », jamais dans la ligne. Ce qu'on ne peut pas lire sur un scan s'écrit « illisible », jamais un chiffre deviné. Les quantités ne se vérifient que pour les clients de `customers.md` : pour tous les autres, une personne lit les quantités. On ne saisit rien dans aucun logiciel : une personne saisit. Le fichier de l'étape garde des compteurs (commandes lues, lignes claires, lignes signalées, lignes illisibles), jamais le contenu des commandes. L'étape reste en attente tant que la personne n'a pas vérifié les signalements et saisi les commandes.",
+      "manque": "aucune compétence publique ne saisit une commande, et ce workflow ne touche jamais au logiciel de commandes. Les télécopies, les écritures à la main et les tampons reviennent avec des « illisible » : c'est la règle qui fonctionne.",
+      "competences": []
+    },
+    {
+      "n": 6,
+      "slug": "devis",
+      "titre": "Semaine 3, les devis",
+      "rend": "Un brouillon de devis chiffré depuis la grille de prix et les trois derniers chantiers semblables, avec un message d'accompagnement ; la personne vérifie le prix et la date et envoie elle-même.",
+      "fichier": "06-devis.md",
+      "regle": "Ne s'ouvre que lorsque la semaine 2 est faite ou sautée au journal. Environ 50 devis passés rangés dans `quotes/`, le nom de fichier terminé par gagné ou perdu quand on le sait : c'est de là que viennent « les trois derniers chantiers semblables », et l'historique contient aussi les devis perdus parce que trop chers, d'où ce marquage. Pour chaque demande : lister ce que le client demande, puis ce qu'il n'a pas dit et dont le prix dépend (finition, emballage, livraison) ; trouver les trois devis passés les plus proches par produit et par quantité, les nommer et dire gagné ou perdu ; chiffrer chaque ligne depuis la grille de `prices.md`, appliquer l'accord du client puis les règles de minimum et de port ; comparer le prix unitaire aux trois devis et dire pourquoi s'il s'écarte de plus de 10 % des trois ; contrôler la remise contre la limite de `prices.md` (au-dessus, l'approbateur de `people.md`). Brouillon dans la forme du dernier devis envoyé, message d'accompagnement de quatre lignes au plus. S'il manque une information dont le prix dépend, on ne la devine pas : on rédige d'abord la question au client, puis le devis avec l'hypothèse écrite en tête. Jamais un taux, une quantité ou un délai inventé : une ligne sans comparable reste un blanc nommé pour la personne. La personne vérifie le prix et la date puis envoie elle-même ; on vérifie chaque ligne des vingt premiers devis, pas seulement le total. La facture d'acompte et la signature ne font pas partie de cette étape : elles relèvent de `/conclure-une-vente:conclure-une-vente`. Le fichier de l'étape garde des compteurs (demandes, brouillons, questions au client, devis vérifiés ligne à ligne), jamais le contenu des devis. L'étape reste en attente tant que la personne n'a pas vérifié et envoyé le devis.",
+      "manque": "les devis se chiffrent sur ce que l'entreprise a déjà facturé : sans historique de devis ni grille de prix à jour, la compétence laisse des blancs nommés plutôt que d'inventer. Ce workflow n'envoie rien au client.",
+      "competences": [
+        {
+          "nom": "small-business:proposal-builder",
+          "role": "par défaut",
+          "pourquoi": "Transforme ce qui est sorti d'un échange avec le client en devis chiffré dans le modèle de l'entreprise, chiffré à partir de deux ou trois travaux comparables déjà facturés, avec une section « non inclus » et les risques dits à la personne seule. Elle sait aussi préparer la signature et l'acompte, ce qui reste hors de cette étape."
+        }
+      ]
+    }
+  ]
+}

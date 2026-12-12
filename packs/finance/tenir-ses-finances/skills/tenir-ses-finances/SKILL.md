@@ -34,7 +34,7 @@ Les finances d'une petite entreprise demandent sept gestes qui reviennent chaque
 
 Les compétences d'Anthropic qu'il appelle (plugin small-business, Apache 2.0) sont embarquées dans ce plugin avec leur mention d'origine (`shared/NOTICE.md`), comme les fiches françaises d'OriginSkill (CC BY 4.0, `shared/NOTICE-originskill.md`) : rien à installer. Si une compétence manque malgré tout, le workflow le dit et fait l'étape à la main. Faire l'étape à la main veut dire suivre sa règle de choix, écrire ce qu'elle doit rendre (dans le fichier de l'étape, ou dans la réponse quand le workflow n'a pas de dossier) et dire ce qui reste à la charge de la personne.
 
-Recruter, tenir ses finances, traiter les demandes clients et faire tourner les opérations sont dans ce même plugin, rien à installer. Les autres workflows cités ici sont publiés à part (le dépôt s'ajoute une fois : `/plugin marketplace add Florentmaisoncelle/zerogravity-skills`) :
+Recruter, traiter les demandes clients et faire tourner les opérations sont dans le plugin automatiser-son-entreprise (`claude plugin install automatiser-son-entreprise --marketplace Florentmaisoncelle/zerogravity-skills`). Les autres workflows cités ici sont publiés à part (le dépôt s'ajoute une fois : `/plugin marketplace add Florentmaisoncelle/zerogravity-skills`) :
 
 ```text
 /plugin install conclure-une-vente@zerogravity

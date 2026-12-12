@@ -38,14 +38,11 @@ Ce workflow s'appuie sur des compétences publiques, installées à part. Aucune
 /plugin install small-business@knowledge-work-plugins
 ```
 
-Les workflows cités ici sont dans le même dépôt (le dépôt s'ajoute une fois : `/plugin marketplace add Florentmaisoncelle/zerogravity-skills`) :
+Recruter, tenir ses finances, traiter les demandes clients et faire tourner les opérations sont dans ce même plugin, rien à installer. Les autres workflows cités ici sont dans le même dépôt (le dépôt s'ajoute une fois : `/plugin marketplace add Florentmaisoncelle/zerogravity-skills`) :
 
 ```text
 /plugin install accueillir-un-nouveau-client@zerogravity
 /plugin install conclure-une-vente@zerogravity
-/plugin install recruter@zerogravity
-/plugin install finance@zerogravity
-/plugin install traiter-les-demandes-clients@zerogravity
 ```
 <!-- prerequis:fin -->
 

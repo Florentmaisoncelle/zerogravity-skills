@@ -86,7 +86,7 @@ Chaque pack est un workflow de [zerogravity.builders](https://zerogravity.builde
 
 ## Anciens noms
 
-- **automatiser-son-entreprise** (ancien nom : consultant-ia). Si vous aviez installé consultant-ia : `/plugin uninstall consultant-ia@zerogravity` puis `/plugin install automatiser-son-entreprise@zerogravity`.
+- **automatiser-son-entreprise** (ancien nom : consultant-ia). Si vous aviez l'ancien pack, retirez-le depuis `/plugin`, puis `/plugin install automatiser-son-entreprise@zerogravity`.
 
 ## Démarrage rapide
 

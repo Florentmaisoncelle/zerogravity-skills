@@ -10,7 +10,7 @@
   ],
   "moment": "demarrer",
   "dossier_etat": "mission/",
-  "mis_a_jour": "2026-11-19",
+  "mis_a_jour": "2026-11-21",
   "methode": {
     "titre": "Pack consultant IA",
     "auteur": "Zero Gravity AI",
@@ -72,6 +72,12 @@
               "nom": "mckinsey-bcg-consulting:mckinsey-research-methodology",
               "role": "autre choix",
               "pourquoi": "Pour comprendre une entreprise vite : lire ses documents publics d'un oeil critique, repérer les chiffres qui détonnent, chercher les meilleures pratiques de son secteur. Écrite en chinois, tirée d'un livre.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:external-forces-analysis",
+              "role": "autre choix",
+              "pourquoi": "À prendre au démarrage de mission pour lire l'environnement externe du client, en complément de la recherche de marché par défaut qui reste centrée sur le marché. En anglais.",
               "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
             }
           ],
@@ -246,6 +252,19 @@
               "nom": "consultant-ia:auditer-crm",
               "role": "par défaut",
               "pourquoi": "Comble un vide : aucune compétence publique n'audite un CRM sur quatre volets (automatisations et intégrations, données, ventes, tableaux de bord) pour rendre, en lecture seule, un bilan priorisé en annexe du diagnostic, puis les annexes du cahier des charges d'une mise en place ou d'une refonte."
+            }
+          ],
+          "reserve": []
+        },
+        {
+          "slug": "poser-le-contexte-de-donnees",
+          "titre": "Poser le contexte de données de l'entreprise",
+          "competences": [
+            {
+              "nom": "data:data-context-extractor",
+              "role": "par défaut",
+              "source": "Anthropic, anthropics/knowledge-work-plugins (36 000 étoiles, https://github.com/anthropics/knowledge-work-plugins)",
+              "pourquoi": "Écrit une fois le contexte de données de l'entreprise (tables, définitions, pièges) : les analyses et les requêtes qui suivent le relisent au lieu de le redécouvrir."
             }
           ],
           "reserve": []
@@ -642,6 +661,12 @@
               "pourquoi": "Porte du kit des champions d'Anthropic : faire adopter l'outil par des relais dans les équipes ; il vit au workflow « Implémenter l'IA en entreprise » (étape 4).",
               "source": "Anthropic, anthropics/claude-plugins-official",
               "maison": "implementer-l-ia-en-entreprise"
+            },
+            {
+              "nom": "mckinsey-bcg-consulting:implementation-scaling-motivation-strategy",
+              "role": "autre choix",
+              "pourquoi": "À prendre pour préparer comment la solution s'étend dans l'entreprise et quel ressort tient dans la durée, là où change-request cadre surtout la demande de modification. En anglais.",
+              "source": "MichaelRochonnn, MichaelRochonnn/mckinsey-bcg-consulting"
             }
           ],
           "reserve": []
@@ -802,6 +827,16 @@
         }
       ],
       "departement": "Mesurer"
+    }
+  ],
+  "agents": [
+    {
+      "slug": "releve-du-gain-chez-le-client",
+      "titre": "Relevé du gain chez le client",
+      "quand": "chaque mois après la mise en service",
+      "rend": "Le gain mesuré contre l'hypothèse de départ, avec l'écart et sa cause probable.",
+      "etat": "en pause",
+      "contrat": "routine/references/releve-du-gain-chez-le-client.md"
     }
   ]
 }

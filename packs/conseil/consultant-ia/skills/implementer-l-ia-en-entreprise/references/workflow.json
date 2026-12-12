@@ -6,7 +6,7 @@
   "metiers": [
     "conseil"
   ],
-  "commande": "/implementer-l-ia-en-entreprise:implementer-l-ia-en-entreprise",
+  "commande": "/consultant-ia:implementer-l-ia-en-entreprise",
   "dossier_etat": "mission/",
   "etapes": [
     {
@@ -209,6 +209,53 @@
             {
               "nom": "consultant-ia:deployer-assistant-ia",
               "pourquoi": "Pour une équipe à équiper sans processus à automatiser : l'usage déjà là, le plan sur des faits relus le jour même, une charte d'une page, le dossier de conformité préparé, les réglages, le pilote et le rendez-vous de pilotage."
+            }
+          ]
+        },
+        {
+          "slug": "animer-l-adoption-avec-des-champions",
+          "titre": "Animer l'adoption avec des champions",
+          "competences": [
+            {
+              "nom": "champion-kit:climb",
+              "role": "par défaut",
+              "pourquoi": "La porte du kit des champions : situe une personne ou une équipe sur les marches de l'adoption et dit quoi essayer ensuite. À prendre en premier, quand la solution est en service et qu'il faut que l'équipe s'en serve vraiment."
+            },
+            {
+              "nom": "champion-kit:maturity",
+              "role": "autre choix",
+              "pourquoi": "Pour savoir où en est toute l'organisation : un rapport de maturité avec une preuve par score, de quoi choisir quoi animer d'abord."
+            },
+            {
+              "nom": "champion-kit:patterns",
+              "role": "autre choix",
+              "pourquoi": "Pour diffuser ce qui marche : repère dans les derniers changements les bonnes pratiques à partager et ce qu'il faut corriger."
+            },
+            {
+              "nom": "champion-kit:routines",
+              "role": "autre choix",
+              "pourquoi": "Pour que l'animation tienne sans y penser : pose les routines du champion, le point hebdomadaire et le contrôle des règles périmées."
+            }
+          ]
+        },
+        {
+          "slug": "donner-des-rendez-vous-a-l-equipe",
+          "titre": "Donner des rendez-vous à l'équipe",
+          "competences": [
+            {
+              "nom": "champion-kit:office-hours",
+              "role": "par défaut",
+              "pourquoi": "Le rendez-vous régulier : installe et anime des permanences, avec l'événement au calendrier, où chacun vient avec son cas."
+            },
+            {
+              "nom": "champion-kit:hackathon",
+              "role": "autre choix",
+              "pourquoi": "Pour un temps fort : prépare une journée d'essai sur le vrai travail en attente de l'équipe."
+            },
+            {
+              "nom": "champion-kit:faq",
+              "role": "autre choix",
+              "pourquoi": "Quand les mêmes questions reviennent : en fait une foire aux questions épinglée pour l'équipe."
             }
           ]
         },

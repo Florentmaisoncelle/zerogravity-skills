@@ -86,6 +86,23 @@ def plugins_installes(config: Path) -> dict[str, dict]:
     return sortie
 
 
+def plugins_desactives(config: Path, projet: Path) -> set[str]:
+    """Les plugins installés mais éteints (`enabledPlugins` à false) : Claude Code ne les charge pas.
+    Mesuré le 12/12 : superpowers, agent-skills et champion-kit étaient comptés présents alors qu'éteints."""
+    eteints: set[str] = set()
+    for f in (config / "settings.json", projet / ".claude" / "settings.json"):
+        if f.exists():
+            try:
+                for cle, actif in json.loads(f.read_text(encoding="utf-8")).get("enabledPlugins", {}).items():
+                    if actif is False:
+                        eteints.add(cle.partition("@")[0])
+                    elif actif is True:
+                        eteints.discard(cle.partition("@")[0])
+            except json.JSONDecodeError:
+                continue
+    return eteints
+
+
 def catalogues(config: Path) -> dict[str, dict]:
     """nom du plugin -> {marketplace, source} d'après les catalogues connus de ce poste."""
     sortie: dict[str, dict] = {}
@@ -176,6 +193,8 @@ def verifier(nom: str, config: Path, projet: Path, plugins: dict) -> dict:
         p = plugins.get(plugin)
         if p is None:
             return {"etat": "plugin absent", "plugin": plugin}
+        if p.get("eteint"):
+            return {"etat": "plugin désactivé", "plugin": plugin}
         racine = p["chemin"]
         if (racine / "skills" / comp / "SKILL.md").exists() or (racine / "commands" / f"{comp}.md").exists():
             return {"etat": "ok", "plugin": plugin, **({"fourni": "compte claude.ai"} if p.get("synchro") else {})}
@@ -187,6 +206,8 @@ def verifier(nom: str, config: Path, projet: Path, plugins: dict) -> dict:
 
 def geste(resultat: dict, nom: str, cat: dict) -> str:
     plugin = resultat.get("plugin")
+    if resultat["etat"] == "plugin désactivé":
+        return f"/plugin enable {plugin} (installé mais éteint dans les réglages)"
     if resultat["etat"] == "absente du plugin installé":
         return f"/plugin marketplace update puis /plugin update {plugin} (la version installée n'a pas « {nom.split(':')[1]} »)"
     if plugin:
@@ -227,6 +248,48 @@ def plugins_en_retard(plugins: dict, config: Path, utiles: set[str]) -> list[dic
     return retards
 
 
+def perimetre_du_pack(config: Path, projet: Path, plugins: dict) -> dict | None:
+    """Ce que la commande d'installation pose : le plugin qui porte la porte de la boucle, plus ses `dependencies`.
+    None quand la porte vit dans la bibliothèque locale (poste de l'auteur) : pas de pack à borner."""
+    porte = trouver_routeur(ROUTEURS_DE_LA_BOUCLE[0], config, projet, plugins)
+    if porte is None:
+        return None
+    hote = next((n for n, p in plugins.items() if p["chemin"] in porte.parents), None)
+    if hote is None:
+        return None
+    noms = {hote}
+    manifeste = plugins[hote]["chemin"] / ".claude-plugin" / "plugin.json"
+    if manifeste.exists():
+        for d in json.loads(manifeste.read_text(encoding="utf-8")).get("dependencies", []):
+            noms.add(d if isinstance(d, str) else d.get("name", ""))
+    competences = set()
+    for n in noms:
+        if n in plugins:
+            dossier = plugins[n]["chemin"] / "skills"
+            if dossier.exists():
+                competences |= {d.name for d in dossier.iterdir() if (d / "SKILL.md").exists()}
+    return {"hote": hote, "plugins": noms, "competences": competences}
+
+
+def borner_au_pack(nom: str, ligne: dict, pack: dict | None) -> None:
+    """N'est indispensable que ce que le pack installe ; le reste devient « autre choix » (règle du 12/12).
+    Une compétence au nom nu absente du pack (compétence personnelle de l'auteur) n'est jamais requise chez un client.
+    Un nom préfixé par un plugin hors du pack, mais dont la compétence est DANS le pack, est un ancien préfixe : défaut."""
+    if pack is None or not ligne["indispensable"] or nom in ROUTEURS_DE_LA_BOUCLE:
+        return
+    prefixe, _, comp = nom.rpartition(":")
+    if prefixe:
+        if prefixe in pack["plugins"]:
+            return
+        if comp in pack["competences"]:
+            ligne.update(etat="ancien préfixe", geste=f"le workflow doit écrire « {pack['hote']}:{comp} » (le pack la porte sous ce nom)")
+            return
+        ligne.update(indispensable=False, hors_pack=True)
+        return
+    if nom not in pack["competences"]:
+        ligne.update(indispensable=False, hors_pack=True)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--config")
@@ -243,12 +306,17 @@ def main() -> int:
               " puis /plugin install consultant-ia@zerogravity).")
         return 2
     plugins, cat = plugins_installes(config), catalogues(config)
+    for nom in plugins_desactives(config, projet):
+        if nom in plugins:
+            plugins[nom]["eteint"] = True
+    pack = perimetre_du_pack(config, projet, plugins)
     lignes = []
     for nom in sorted(appels):
         r = verifier(nom, config, projet, plugins)
         r.update(nom=nom, appele_par=sorted(appels[nom]["appele_par"]), indispensable=appels[nom]["indispensable"])
         if r["etat"] != "ok":
             r["geste"] = geste(r, nom, cat)
+            borner_au_pack(nom, r, pack)
         lignes.append(r)
     utiles = {n.partition(":")[0] for n in appels if ":" in n}
     retards = [] if a.hors_ligne else plugins_en_retard(plugins, config, utiles)
@@ -256,7 +324,7 @@ def main() -> int:
     facultatifs = [l for l in lignes if l["etat"] != "ok" and not l["indispensable"]]
 
     if a.json:
-        print(json.dumps({"config": str(config), "appels": len(lignes), "manques": manques, "facultatifs_absents": facultatifs,
+        print(json.dumps({"config": str(config), "appels": len(lignes), "manques": manques, "facultatifs_absents": facultatifs, "lignes": lignes,
                           "retards": retards, "ok": not manques and not retards}, ensure_ascii=False, indent=1))
     else:
         print(f"Étape 0 · vérifier l'installation ({config})")

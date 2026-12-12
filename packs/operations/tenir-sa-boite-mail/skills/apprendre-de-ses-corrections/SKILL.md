@@ -62,4 +62,4 @@ Chaque règle tient en une ligne, dit ce qu'elle remplace, et ne contient aucun 
 
 `boite-mail/<AAAA-MM-JJ>/07-corrections.md` : une ligne par écart (numéro, nature, règle proposée, oui ou non), le comptage du passage, et la revue quand elle a lieu. Et, avec le oui de la personne, une ligne datée en bas de `regles.md` ou de `voix.md`, plus une ligne au journal.
 
-*Adapté de `small-business:inbox-manager` (étape « enregistrer les corrections »), Anthropic, Apache 2.0, appelé et non recopié ; idée des règles en phrases corrigées tirée d'`executive-ai-assistant` (MIT).*
+*Adapté de `tenir-sa-boite-mail:inbox-manager` (étape « enregistrer les corrections »), Anthropic, Apache 2.0, appelé et non recopié ; idée des règles en phrases corrigées tirée d'`executive-ai-assistant` (MIT).*

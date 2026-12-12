@@ -12,7 +12,7 @@ description: >-
 metadata:
   scope: "la boîte mail professionnelle d'une TPE ou PME française, Gmail (testé) ou texte collé ; Outlook et Microsoft 365 non testés"
   owns: "l'ordre des sept étapes, l'état dérivé du dossier boite-mail/, le journal des décisions, la règle « des numéros, jamais des noms » dans le dossier d'état"
-  consumes: "les sept compétences du pack ; les plugins Anthropic small-business (obligatoire) et customer-support (conseillé)"
+  consumes: "les sept compétences du pack ; inbox-manager et speed-to-lead, compétences d'Anthropic (Apache 2.0) embarquées dans ce pack ; le plugin customer-support d'Anthropic (conseillé)"
 ---
 
 # /tenir-sa-boite-mail:tenir-sa-boite-mail : d'une boîte qui déborde à une boîte tenue, en une commande
@@ -25,14 +25,9 @@ Une boîte mail se perd de trois façons : on ne sait plus ce qui attend, on ré
 
 ## Avant de commencer
 
-**Compagnons à installer** (marketplace d'Anthropic `anthropics/knowledge-work-plugins`, Apache 2.0) :
+**Tout est dans le pack** : le tri et la réponse rapide s'appuient sur `/tenir-sa-boite-mail:inbox-manager` et `/tenir-sa-boite-mail:speed-to-lead`, deux compétences d'Anthropic (Apache 2.0) embarquées telles quelles, avec leur mention d'origine (`shared/NOTICE.md`). Rien d'autre à installer.
 
-```text
-claude plugin install small-business --marketplace anthropics/knowledge-work-plugins
-claude plugin install customer-support --marketplace anthropics/knowledge-work-plugins
-```
-
-small-business est obligatoire (le pack appelle `/small-business:inbox-manager` et `/small-business:speed-to-lead`). customer-support est conseillé, pour les cas délicats. Si la commande est refusée, ajouter d'abord la marketplace : `claude plugin marketplace add anthropics/knowledge-work-plugins`.
+Conseillé pour les cas délicats (retard à annoncer, refus, client mécontent) : `claude plugin install customer-support --marketplace anthropics/knowledge-work-plugins`.
 
 - **Messagerie** : Gmail par le connecteur, testé. Outlook et Microsoft 365 : non testé. Repli : la personne colle ou transfère le texte des mails, le pack travaille dessus et rend des brouillons à copier.
 - **Le dossier** : `boite-mail/` à la racine du projet de l'entreprise, un sous-dossier par passage (`boite-mail/AAAA-MM-JJ/`). Si le dossier courant appartient à un autre produit, le dire en une ligne et demander où vit l'entreprise : rien ne s'écrit avant.
@@ -41,11 +36,11 @@ small-business est obligatoire (le pack appelle `/small-business:inbox-manager` 
 <!-- prerequis:debut -->
 ## Prérequis
 
-Ce workflow s'appuie sur des compétences publiques, installées à part. Aucune n'est indispensable : si l'une manque, le workflow le dit et fait l'étape à la main. Faire l'étape à la main veut dire suivre sa règle de choix, écrire ce qu'elle doit rendre (dans le fichier de l'étape, ou dans la réponse quand le workflow n'a pas de dossier) et dire ce qui reste à la charge de la personne.
+Tout ce dont ce workflow a besoin est dans le pack. Un compagnon conseillé s'installe à part ; il n'est pas indispensable : si l'une manque, le workflow le dit et fait l'étape à la main. Faire l'étape à la main veut dire suivre sa règle de choix, écrire ce qu'elle doit rendre (dans le fichier de l'étape, ou dans la réponse quand le workflow n'a pas de dossier) et dire ce qui reste à la charge de la personne.
 
 ```text
 /plugin marketplace add anthropics/knowledge-work-plugins
-/plugin install small-business@knowledge-work-plugins
+/plugin install customer-support@knowledge-work-plugins
 ```
 
 Les workflows cités ici, traiter-les-demandes-clients et tenir-ses-finances, sont dans le plugin automatiser-son-entreprise.
@@ -79,8 +74,8 @@ Dernière décision  <date> · <étape> · <décision>
 | # | Étape | Compétence | Ce qu'elle laisse |
 |---|---|---|---|
 | 1 | Régler sa boîte | `/tenir-sa-boite-mail:regler-sa-boite` | `regles.md`, `libelles.md`, `transmission.md`, `voix.md`, `journal.md` |
-| 2 | Trier et dire ce qui attend | `/tenir-sa-boite-mail:trier-sa-boite` (appelle `/small-business:inbox-manager`) | `02-tri.md` |
-| 3 | Répondre vite aux demandes entrantes | `/tenir-sa-boite-mail:repondre-vite-aux-demandes` (appelle `/small-business:speed-to-lead`) | `03-demandes.md` |
+| 2 | Trier et dire ce qui attend | `/tenir-sa-boite-mail:trier-sa-boite` (appelle `/tenir-sa-boite-mail:inbox-manager`) | `02-tri.md` |
+| 3 | Répondre vite aux demandes entrantes | `/tenir-sa-boite-mail:repondre-vite-aux-demandes` (appelle `/tenir-sa-boite-mail:speed-to-lead`) | `03-demandes.md` |
 | 4 | Écrire dans sa voix | `/tenir-sa-boite-mail:rediger-dans-sa-voix` | `04-brouillons.md` |
 | 5 | Relancer sans harceler | `/tenir-sa-boite-mail:relancer-sans-harceler` | `05-relances.md` |
 | 6 | Ranger et filtrer | `/tenir-sa-boite-mail:ranger-et-filtrer` | `06-filtres.md` |
@@ -127,4 +122,4 @@ La table ci-dessous vient de `references/workflow.json`.
 
 `boite-mail/journal.md` (une ligne par décision) et l'état affiché. Chaque étape écrit son propre fichier, listé dans le tableau ci-dessus. Aucune compétence ne réécrit le fichier d'une autre : `regles.md` et `voix.md` ne changent que par l'étape 1 et l'étape 7, avec le oui de la personne.
 
-*Compagnons Anthropic, Apache 2.0 : small-business et customer-support, installés et appelés, jamais recopiés.*
+*Origine : inbox-manager, speed-to-lead et le dossier `shared/` viennent du plugin small-business d'Anthropic (Apache 2.0), copiés sans modification avec leur mention (`shared/NOTICE.md`) ; customer-support reste un compagnon installé à part.*

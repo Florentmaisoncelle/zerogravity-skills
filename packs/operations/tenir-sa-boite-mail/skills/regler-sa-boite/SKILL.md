@@ -10,7 +10,7 @@ description: >-
 metadata:
   scope: "le réglage initial et rare de la boîte mail d'une TPE ou PME française"
   owns: "regles.md, libelles.md, transmission.md, voix.md, journal.md de boite-mail/ ; les gabarits vides de references/"
-  consumes: "le connecteur Gmail (lecture, libellés) ou du texte collé ; shared/voice-profile.md du plugin small-business comme modèle de forme"
+  consumes: "le connecteur Gmail (lecture, libellés) ou du texte collé ; shared/voice-profile.md (embarqué, Anthropic, Apache 2.0) comme modèle de forme"
 ---
 
 # /tenir-sa-boite-mail:regler-sa-boite : poser les règles une fois, pour que tout le reste se déroule seul
@@ -62,4 +62,4 @@ Quand la rouvrir : un nouveau type de mail revient souvent, la personne change d
 
 Dans `boite-mail/` : `regles.md`, `libelles.md`, `transmission.md`, `voix.md`, `journal.md` (gabarits dans `references/`). Aucun fichier ne contient d'adresse de personne, de nom, de contenu de mail ni de donnée sensible.
 
-*Voix : forme adaptée de small-business `shared/voice-profile.md`, Anthropic, Apache 2.0, lue et non recopiée.*
+*Voix : forme adaptée de `shared/voice-profile.md` (plugin small-business d'Anthropic, Apache 2.0, embarqué dans le pack avec sa mention).*

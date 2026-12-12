@@ -10,14 +10,14 @@ description: >-
 metadata:
   scope: "la rédaction des brouillons de réponse d'une TPE ou PME française, en français, brouillon seulement"
   owns: "le fichier 04-brouillons.md d'un passage ; la règle « jamais un prix, une date ou un engagement qui n'est pas dans le fil »"
-  consumes: "voix.md, regles.md, 02-tri.md et 03-demandes.md de boite-mail/ ; /small-business:inbox-manager ; le connecteur Gmail (create_draft)"
+  consumes: "voix.md, regles.md, 02-tri.md et 03-demandes.md de boite-mail/ ; /tenir-sa-boite-mail:inbox-manager ; le connecteur Gmail (create_draft)"
 ---
 
 # /tenir-sa-boite-mail:rediger-dans-sa-voix : une réponse qui ressemble à la personne, jamais envoyée à sa place
 
 ## Ce qu'elle fait
 
-Pour chaque message qui demande une réponse, elle écrit un brouillon dans la messagerie (dans le fil quand le connecteur le permet), avec la voix de `voix.md`. Les patterns de réponse par type de mail viennent de `/small-business:inbox-manager` ; cette compétence dit ce que notre surcouche impose en France.
+Pour chaque message qui demande une réponse, elle écrit un brouillon dans la messagerie (dans le fil quand le connecteur le permet), avec la voix de `voix.md`. Les patterns de réponse par type de mail viennent de `/tenir-sa-boite-mail:inbox-manager` ; cette compétence dit ce que notre surcouche impose en France.
 
 Règle commune du pack : brouillon seulement, la personne envoie ; aucun outil d'envoi du connecteur (`send_message`, `reply`, `forward`), seulement la création de brouillon (`create_draft`) ; aucune désinscription, suppression, archivage d'un mail d'une personne ni filtre créé sans son oui.
 
@@ -25,7 +25,7 @@ Règle commune du pack : brouillon seulement, la personne envoie ; aucun outil d
 
 - `voix.md` existe. Si elle porte « non apprise », écrire sobre et neutre, le dire en tête de `04-brouillons.md`, et proposer de nourrir la voix avec trois mails dont la personne est contente. Jamais de personnalité inventée.
 - `02-tri.md` et `03-demandes.md` du passage donnent la liste des mails à traiter (décision « répondre »).
-- Plugin small-business installé : `claude plugin install small-business --marketplace anthropics/knowledge-work-plugins`. customer-support est conseillé pour les cas délicats.
+- customer-support est conseillé pour les cas délicats : `claude plugin install customer-support --marketplace anthropics/knowledge-work-plugins`.
 - Gmail : testé. Outlook et Microsoft 365 : non testé. Sur du texte collé, le brouillon s'affiche dans le chat, prêt à copier.
 
 ## Étapes
@@ -60,4 +60,4 @@ Règle commune du pack : brouillon seulement, la personne envoie ; aucun outil d
 
 `boite-mail/<AAAA-MM-JJ>/04-brouillons.md` : un index, une ligne par brouillon (`B01`…) avec le numéro du mail (`M01`), le type de réponse, l'état (prêt, à compléter, refusé avec la raison) et le champ à compléter s'il y en a. Jamais le texte du brouillon : il vit dans la messagerie.
 
-*Adapté de `small-business:inbox-manager` (`reference/reply_drafting.md`) et de `shared/voice-profile.md`, Anthropic, Apache 2.0, appelés et non recopiés.*
+*Adapté de `tenir-sa-boite-mail:inbox-manager` (`reference/reply_drafting.md`) et de `shared/voice-profile.md`, Anthropic, Apache 2.0, appelés et non recopiés.*

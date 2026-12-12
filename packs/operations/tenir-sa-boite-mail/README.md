@@ -6,10 +6,9 @@ Sept étapes dans l'ordre : régler sa boîte une fois, trier et dire ce qui att
 
 ```text
 claude plugin install tenir-sa-boite-mail --marketplace Florentmaisoncelle/zerogravity-skills
-claude plugin install small-business --marketplace anthropics/knowledge-work-plugins
 ```
 
-La première commande installe le pack ; la seconde, le plugin d'Anthropic qu'il appelle pour trier et pour répondre vite (Apache 2.0). Conseillé pour les cas délicats : `claude plugin install customer-support --marketplace anthropics/knowledge-work-plugins`.
+Une seule commande : le tri et la réponse rapide s'appuient sur deux compétences d'Anthropic, inbox-manager et speed-to-lead (Apache 2.0), embarquées dans le pack avec leur mention d'origine. Conseillé pour les cas délicats : `claude plugin install customer-support --marketplace anthropics/knowledge-work-plugins`.
 
 ## Lancer
 
@@ -29,4 +28,4 @@ Le pack ne fait que des brouillons : vous envoyez vous-même. Aucun mail ne part
 
 ## Licence
 
-MIT. Les plugins d'Anthropic appelés (small-business, customer-support) gardent leur licence Apache 2.0 et leur auteur : ils sont appelés, jamais recopiés.
+MIT pour nos compétences. inbox-manager, speed-to-lead et le dossier `shared/` viennent du plugin small-business d'Anthropic : ils gardent leur licence Apache 2.0 (`shared/LICENSE-APACHE-2.0`) et leur mention d'origine (`shared/NOTICE.md`).

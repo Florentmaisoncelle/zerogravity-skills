@@ -26,6 +26,7 @@ Règle commune du pack : brouillon seulement, la personne envoie ; aucun outil d
 - Les réglages existent (`regles.md`, `libelles.md`, `transmission.md`, `voix.md`). Sinon, lancer `/tenir-sa-boite-mail:regler-sa-boite` d'abord.
 - `inbox-manager` est dans le pack (compétence d'Anthropic, Apache 2.0) : rien à installer.
 - Périmètre : la boîte de réception, depuis le dernier passage (lu dans `journal.md`), plus les fils restés sans réponse depuis deux semaines. Métadonnées d'abord (expéditeur, objet, date), le corps seulement quand il faut décider.
+- **Passages de main d'inbox-manager et speed-to-lead** : ces compétences d'Anthropic renvoient parfois vers des voisines restées hors du pack (`ap-processor`, `invoice-chase`, `crm-autopilot`, `outreach-composer`…). Une facture fournisseur ou une relance d'impayé va au workflow tenir-ses-finances, un suivi de prospect au pack de prospection ; si ce pack n'est pas installé, la ligne reste dans « ce qui attend » avec le geste à faire à la main. Le bloc `## Business context` qu'elles cherchent est remplacé par `regles.md` et `voix.md`.
 - Outlook et Microsoft 365 : non testé. Repli : la personne colle ou transfère le texte des mails ; même tri, mêmes brouillons à copier.
 - Piège Gmail : une recherche par identifiant de libellé rend zéro sans erreur. Chercher par nom (`label:Clients`) et recouper avec le compteur de `list_labels`. Un zéro n'est pas « rien à faire ».
 

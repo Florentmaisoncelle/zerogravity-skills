@@ -26,6 +26,7 @@ Règle commune du pack : brouillon seulement, la personne envoie ; aucun outil d
 
 - Réglages faits (`/tenir-sa-boite-mail:regler-sa-boite`) ; `voix.md` lu.
 - `speed-to-lead` est dans le pack (compétence d'Anthropic, Apache 2.0) : rien à installer.
+- **Passages de main d'inbox-manager et speed-to-lead** : ces compétences d'Anthropic renvoient parfois vers des voisines restées hors du pack (`ap-processor`, `invoice-chase`, `crm-autopilot`, `outreach-composer`…). Une facture fournisseur ou une relance d'impayé va au workflow tenir-ses-finances, un suivi de prospect au pack de prospection ; si ce pack n'est pas installé, la ligne reste dans « ce qui attend » avec le geste à faire à la main. Le bloc `## Business context` qu'elles cherchent est remplacé par `regles.md` et `voix.md`.
 - **Où arrivent les demandes** : une boîte (Gmail testé ; Outlook non testé, repli sur du texte collé), un formulaire qui notifie par mail, une plateforme qui notifie par mail. Le pack ne lit pas les plateformes elles-mêmes.
 - **Critères de qualification** : s'ils manquent, les proposer à partir des affaires déjà gagnées et les faire confirmer en un seul échange, pas un questionnaire.
 - **Déclenchement.** Sans déclencheur, c'est un passage à la demande ou planifié. Pour réveiller le brouillon dès qu'une demande arrive (filtre de transfert vers un automate Make ou n8n, ou prise de rendez-vous), voir `/automatiser-son-entreprise:brancher-un-declencheur`. On n'affiche aucun délai de réponse tant qu'il n'a pas été mesuré chez la personne.

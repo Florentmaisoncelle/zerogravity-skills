@@ -235,6 +235,16 @@ que la mission utilise, et n'autoriser un connecteur que source par source, en l
 
 ## Installation
 
+Une seule commande, dans un terminal : elle ajoute le dépôt, installe le pack et ses deux packs compagnons (Entretenir son système, Créer un agent IA).
+
+```bash
+claude plugin install consultant-ia --marketplace Florentmaisoncelle/zerogravity-skills
+```
+
+Puis, dans Claude Code : `/consultant-ia:implementer-l-ia-en-entreprise`.
+
+Depuis Claude Code lui-même :
+
 ```bash
 /plugin marketplace add Florentmaisoncelle/zerogravity-skills
 /plugin install consultant-ia

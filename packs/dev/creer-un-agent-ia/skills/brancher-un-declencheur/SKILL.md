@@ -65,7 +65,7 @@ Une fiche courte, qu'on peut relire sans connaître le mécanisme :
 Événement      : <ce qui se passe dans le monde>
 Signal         : <ce que l'outil émet, ou sa trace>
 Délai, volume  : <acceptable / par jour>  →  horaire ou appel
-Agent          : <scénario IA / PC / tâche cloud / plateforme>  — <pourquoi>
+Agent          : <scénario IA / PC / tâche cloud / plateforme>, <pourquoi>
 Pont           : <aucun / Make / n8n / Zapier / programme>
 Sortie         : <où l'agent range son travail pour relecture>
 Coût           : <ce qui consomme, et quand>

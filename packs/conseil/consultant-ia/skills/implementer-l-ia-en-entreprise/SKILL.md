@@ -1,7 +1,7 @@
 ---
 name: implementer-l-ia-en-entreprise
 description: >-
-  Pour un consultant ou un indépendant en mission chez un client, qui veut implémenter l'IA ou l'automatisation de bout en bout (« où l'IA peut-elle nous aider ? », « on veut automatiser la relance des factures », « une mission IA chez ce client », « audit IA puis mise en place », « où en est la mission ? ») → enchaîner les cinq étapes : le conseil, mené par la porte du pack de conseil en IA (`consultant-ia:router-conseiller-une-mission-ia`, de la découverte au plan), puis construire en essai, tester, mettre en service et faire adopter, mesurer le gain. Se lance par `/consultant-ia:implementer-l-ia-en-entreprise`. Déclencheurs : « mission IA », « implémenter l'IA en entreprise », « stratégie d'automatisation pour un client ». Pas pour créer son propre agent ou système (`/creer-un-agent-ia:creer-un-agent-ia`), ni pour trancher une stratégie d'entreprise (`/decider-une-strategie:decider-une-strategie`).
+  Pour un consultant ou un indépendant en mission chez un client, qui veut implémenter l'IA ou l'automatisation de bout en bout (« où l'IA peut-elle nous aider ? », « on veut automatiser la relance des factures », « une mission IA chez ce client », « audit IA puis mise en place », « où en est la mission ? », « boucle complète », « analyse tout notre système ») → enchaîner les cinq étapes : le conseil, mené par la porte du pack de conseil en IA (`consultant-ia:router-conseiller-une-mission-ia`, de la découverte au plan), puis construire en essai, tester, mettre en service et faire adopter, mesurer le gain. Se lance par `/consultant-ia:implementer-l-ia-en-entreprise`. Déclencheurs : « mission IA », « implémenter l'IA en entreprise », « stratégie d'automatisation pour un client ». Pas pour créer son propre agent ou système (`/creer-un-agent-ia:creer-un-agent-ia`), ni pour trancher une stratégie d'entreprise (`/decider-une-strategie:decider-une-strategie`).
 ---
 
 # Implémenter l'IA en entreprise : de l'idée à la solution mesurée, chez un client
@@ -93,6 +93,35 @@ Pour le conseil (étape 1), lancer `consultant-ia:router-conseiller-une-mission-
 | 4 | Mettre en service et faire adopter | Déployer un assistant IA dans une équipe : `consultant-ia:deployer-assistant-ia` · Animer l'adoption avec des champions : `champion-kit:climb` ; `champion-kit:maturity` ; `champion-kit:patterns` ; `champion-kit:routines` · Donner des rendez-vous à l'équipe : `champion-kit:office-hours` ; `champion-kit:hackathon` ; `champion-kit:faq` · Préparer la bascule et le retour arrière : `engineering:deploy-checklist` ; `agent-skills:shipping-and-launch` ; `operations:change-request` ; `consultant-ia:piloter-mise-en-service` · Annoncer le changement à l'équipe : `product-management:stakeholder-update` · Transférer à un exploitant nommé : `operations:runbook` | La mise en service se fait par le workflow « Créer un agent IA » (étape Mettre en service), qui lit 85-recette.md et écrit 90-mise-en-service.md dans le même dossier de mission ; validée au journal, la mesure (95) revient ici avec mesurer-gains. Elle ne s'ouvre que si le verdict de la recette est « prêt » ou « prêt avec réserves », validé au journal. Quand rien n'est construit (construction et recette sans objet), il n'y a pas de recette : elle s'ouvre sur le plan (70-plan.md) validé au journal. Le retour arrière existe avant l'action, et la bascule se décide par écrit. L'adoption fait partie de la mise en service : une solution que personne n'utilise n'est pas en service. |
 | 5 | Mesurer le gain et maintenir | `consultant-ia:router-conseiller-une-mission-ia` · Relever le gain réel et les coûts sur relevés : `consultant-ia:mesurer-gains` · Rendre compte du gain et des risques au client : `operations:status-report` · Maintenir la solution et traiter les incidents : `engineering:incident-response` ; `agent-skills:observability-and-instrumentation` | La mesure se mène par la porte du pack ; son étape (« Mesurer le gain », la neuvième de « Conseiller une mission IA »), ses tâches et leurs compétences vivent sur sa page et ne se redisent pas ici. Elle ne s'ouvre que si la bascule est inscrite au journal. |
 <!-- etapes:fin -->
+
+### 1 bis. La boucle complète, d'une seule commande
+
+Sur « boucle complète », « analyse tout notre système », ou une commande lancée sur un dépôt sans besoin nommé
+(`/consultant-ia:implementer-l-ia-en-entreprise boucle <dossier du dépôt>`), le workflow déroule six
+temps sur le système réel de l'entreprise, sans revenir demander entre deux. Un fichier par temps dans `mission/`, un
+état par temps dans `mission/boucle.md` (`fait`, `sans objet`, `non lancé`, `retour à N`).
+
+| Temps | Ce qui se fait | Qui le fait | Fichier |
+|---|---|---|---|
+| 0. Vérifier l'installation | tout ce que la boucle appelle répond, sinon le geste exact ; on ne part qu'à zéro manque indispensable | `consultant-ia:verifier-installation` | `00-installation.md` |
+| 1. Cartographier et nettoyer | relire le dépôt, ses règles, ses compétences ; mesurer, puis corriger ce qui gêne | `entretenir-son-systeme:router-entretenir-son-systeme` (`entretenir-son-systeme:optimise-systeme` d'abord) | `05-systeme.md` |
+| 2. Trouver les opportunités | ce qui n'est pas traité, chiffré sur les données réelles | porte « découverte » de `consultant-ia:router-conseiller-une-mission-ia` (`consultant-ia:auditer-processus`, `consultant-ia:decouvrir-cas-usage`, `consultant-ia:chiffrer-rentabilite`) | `01` à `04` |
+| 3. Construire le meilleur cas | une compétence ou un agent sur le cas retenu, en essai | étape 2 du tableau (`consultant-ia:concevoir-solution`, `consultant-ia:construire-solution`) | `60`, `70`, `80` |
+| 4. Tester, mettre en service, mesurer | recette, adoption, gain sur relevés | étapes 3 à 5 du tableau | `85`, `90`, `95` |
+| 5. Relire comment Claude a travaillé | pour chaque temps : la compétence utilisée, ce qu'elle a produit, ce qui a manqué ; une compétence qui a déçu se reprend avec `skill-creator:skill-creator` | ce workflow | `99-relecture.md` |
+
+Règles de la boucle :
+- **Revenir en arrière** : quand un temps découvre que son entrée est fausse (le chiffrage montre un cas mal cadré, la
+  recette montre une spécification incomplète), il écrit au journal « retour à N : raison », rouvre le fichier du
+  temps N, puis la boucle reprend de N. Un retour n'efface rien : l'ancienne version reste dans le fichier, datée.
+- **Rien d'inventé** : un chiffre vient des données de l'entreprise ou reste « non mesuré », avec ce qu'il faudrait.
+- **Un dépôt partagé se nettoie en archivant** (`_archive/<date>/`), jamais en supprimant, et jamais le travail non
+  commité de quelqu'un d'autre.
+- **Le temps 4 dure le temps réel** : la mesure attend ses relevés. La boucle s'arrête alors sur « mesure en cours,
+  relevé le <date> », jamais sur un gain annoncé.
+- **Rien ne part dehors** : aucun envoi, aucune publication, aucun outil réel touché sans le feu vert de la personne.
+- **Le rapport** : `mission/rapport-boucle.md`, une ligne par temps (état, ce qui est fait, ce qui reste), puis les
+  opportunités chiffrées et la relecture des compétences. Il reste dans le dossier du client, jamais dans le plugin.
 
 ### 2. Clore un passage
 

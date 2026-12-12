@@ -1,0 +1,17 @@
+{
+  "name": "tenir-sa-boite-mail",
+  "description": "Sept étapes dans l'ordre : régler sa boîte une fois, trier et dire ce qui attend, répondre vite aux demandes entrantes, écrire dans sa voix, relancer sans harceler, ranger et filtrer, apprendre de ses corrections. Brouillon seulement : la personne envoie.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Zero Gravity AI"
+  },
+  "homepage": "https://zerogravity.builders",
+  "repository": "",
+  "license": "MIT",
+  "keywords": [
+    "operations",
+    "email",
+    "workflow",
+    "claude-code"
+  ]
+}

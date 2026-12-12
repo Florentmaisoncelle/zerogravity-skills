@@ -21,7 +21,7 @@ Ce workflow s'appuie sur des compétences publiques, installées à part. Aucune
 /plugin marketplace add Florentmaisoncelle/zerogravity-skills
 /plugin marketplace add anthropics/knowledge-work-plugins
 /plugin marketplace add coreyhaines31/marketingskills
-/plugin install consultant-ia@zerogravity
+/plugin install consultant-ia@consultant-ia
 /plugin install marketing-skills@marketingskills
 /plugin install sales@knowledge-work-plugins
 /plugin install small-business@knowledge-work-plugins

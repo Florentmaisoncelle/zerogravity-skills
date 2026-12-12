@@ -142,6 +142,12 @@
       "category": "customer-success"
     },
     {
+      "name": "tenir-sa-boite-mail",
+      "source": "./packs/operations/tenir-sa-boite-mail",
+      "description": "Sept étapes dans l'ordre : régler sa boîte une fois, trier et dire ce qui attend, répondre vite aux demandes entrantes, écrire dans sa voix, relancer sans harceler, ranger et filtrer, apprendre de ses corrections. Brouillon seulement : la personne envoie.",
+      "category": "operations"
+    },
+    {
       "name": "recruter",
       "source": "./packs/rh/recruter",
       "description": "Cinq étapes dans l'ordre : décider d'embaucher, écrire le paquet de recrutement, trier et répondre à tous les candidats, faire l'offre, préparer l'arrivée. Chaque étape est découpée en tâches au geste, avec la compétence d'un dépôt reconnu par défaut ; ce qui manque se dit franchement.",

@@ -33,7 +33,7 @@ Ce workflow s'appuie sur des compétences publiques, installées à part. Aucune
 /plugin install claude-api@anthropic-agent-skills
 /plugin install entretenir-son-systeme@zerogravity
 /plugin install superviser-ses-sessions@zerogravity
-/plugin install consultant-ia@zerogravity
+/plugin install consultant-ia@consultant-ia
 /plugin install cowork-plugin-management@knowledge-work-plugins
 /plugin install data@knowledge-work-plugins
 /plugin install devtools@facebook
@@ -67,7 +67,7 @@ Les workflows cités ici sont dans le même dépôt (le dépôt s'ajoute une foi
 ```text
 /plugin install cadrer-un-chantier@zerogravity
 /plugin install creer-une-app@zerogravity
-/plugin install consultant-ia@zerogravity
+/plugin install automatiser-son-entreprise@zerogravity
 /plugin install reflechir-a-fond@zerogravity
 ```
 

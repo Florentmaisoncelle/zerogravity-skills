@@ -26,7 +26,7 @@ Les workflows cités ici sont dans le même dépôt (le dépôt s'ajoute une foi
 
 ```text
 /plugin install cadrer-un-chantier@zerogravity
-/plugin install consultant-ia@zerogravity
+/plugin install automatiser-son-entreprise@zerogravity
 /plugin install poser-sa-strategie-marketing@zerogravity
 /plugin install reflechir-a-fond@zerogravity
 ```

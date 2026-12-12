@@ -2,6 +2,16 @@
 
 Ce dépôt est sous licence MIT (voir [LICENSE](LICENSE)). Cette liste est générée : elle relève, pack par pack, les passages qui citent un auteur tiers ou une licence tierce. Les licences d'origine restent celles des auteurs.
 
+## automatiser-son-entreprise
+
+- `packs/conseil/automatiser-son-entreprise/skills/apprendre-de-ses-corrections/SKILL.md` ligne 65 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (étape « enregistrer les corrections »), Anthropic, Apache 2.0, appelé et non recopié ; idée des règles en p
+- `packs/conseil/automatiser-son-entreprise/skills/ranger-et-filtrer/SKILL.md` ligne 65 (Apache 2.0) : *Méthode maison (discipline des filtres : export avant, critère étroit, témoins positif et négatif, relecture). Aucune pièce d'Anthropic recopiée ; pi
+- `packs/conseil/automatiser-son-entreprise/skills/rediger-dans-sa-voix/SKILL.md` ligne 63 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (`reference/reply_drafting.md`) et de `shared/voice-profile.md`, Anthropic, Apache 2.0, appelés et non recop
+- `packs/conseil/automatiser-son-entreprise/skills/regler-sa-boite/SKILL.md` ligne 65 (Apache 2.0) : *Voix : forme adaptée de small-business `shared/voice-profile.md`, Anthropic, Apache 2.0, lue et non recopiée.*
+- `packs/conseil/automatiser-son-entreprise/skills/repondre-vite-aux-demandes/SKILL.md` ligne 65 (Apache 2.0) : *Adapté de `small-business:speed-to-lead` (et de `reference/approval.md`), Anthropic, Apache 2.0, appelé et non recopié.*
+- `packs/conseil/automatiser-son-entreprise/skills/tenir-sa-boite-mail/SKILL.md` ligne 28 (Apache 2.0) : **Compagnons à installer** (marketplace d'Anthropic `anthropics/knowledge-work-plugins`, Apache 2.0) :
+- `packs/conseil/automatiser-son-entreprise/skills/trier-sa-boite/SKILL.md` ligne 67 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (avec `reference/triage_rules.md`, `reference/gotchas.md` et `shared/gmail-inbox-traps.md`), Anthropic, Apac
+
 ## leadlint
 
 - `packs/vente/leadlint/LICENSE` ligne 12 (mention de droits) : The above copyright notice and this permission notice shall be included in all
@@ -39,4 +49,15 @@ Ce dépôt est sous licence MIT (voir [LICENSE](LICENSE)). Cette liste est gén�
 - `packs/marketing/referencer-son-site/README.md` ligne 44 (mention de droits) : - `seo-search-console` : retravaillée depuis https://github.com/ericosiu/ai-marketing-skills, Copyright (c) 2026 Single Grain, licence MIT, texte dans
 - `packs/marketing/referencer-son-site/skills/seo-search-console/LICENSE-single-grain.txt` ligne 3 (mention de droits) : Copyright (c) 2026 Single Grain
 - `packs/marketing/referencer-son-site/skills/seo-search-console/SKILL.md` ligne 66 (retravaillé depuis un tiers) : Retravaillé depuis seo-ops d'AI Marketing Skills (Single Grain, MIT), https://github.com/ericosiu/ai-marketing-skills (gsc_client.py et gsc_auth.py se
+
+## tenir-sa-boite-mail
+
+- `packs/operations/tenir-sa-boite-mail/README.md` ligne 12 (Apache 2.0) : La première commande installe le pack ; la seconde, le plugin d'Anthropic qu'il appelle pour trier et pour répondre vite (Apache 2.0). Conseillé pour 
+- `packs/operations/tenir-sa-boite-mail/skills/apprendre-de-ses-corrections/SKILL.md` ligne 65 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (étape « enregistrer les corrections »), Anthropic, Apache 2.0, appelé et non recopié ; idée des règles en p
+- `packs/operations/tenir-sa-boite-mail/skills/ranger-et-filtrer/SKILL.md` ligne 65 (Apache 2.0) : *Méthode maison (discipline des filtres : export avant, critère étroit, témoins positif et négatif, relecture). Aucune pièce d'Anthropic recopiée ; pi
+- `packs/operations/tenir-sa-boite-mail/skills/rediger-dans-sa-voix/SKILL.md` ligne 63 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (`reference/reply_drafting.md`) et de `shared/voice-profile.md`, Anthropic, Apache 2.0, appelés et non recop
+- `packs/operations/tenir-sa-boite-mail/skills/regler-sa-boite/SKILL.md` ligne 65 (Apache 2.0) : *Voix : forme adaptée de small-business `shared/voice-profile.md`, Anthropic, Apache 2.0, lue et non recopiée.*
+- `packs/operations/tenir-sa-boite-mail/skills/repondre-vite-aux-demandes/SKILL.md` ligne 65 (Apache 2.0) : *Adapté de `small-business:speed-to-lead` (et de `reference/approval.md`), Anthropic, Apache 2.0, appelé et non recopié.*
+- `packs/operations/tenir-sa-boite-mail/skills/tenir-sa-boite-mail/SKILL.md` ligne 28 (Apache 2.0) : **Compagnons à installer** (marketplace d'Anthropic `anthropics/knowledge-work-plugins`, Apache 2.0) :
+- `packs/operations/tenir-sa-boite-mail/skills/trier-sa-boite/SKILL.md` ligne 67 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (avec `reference/triage_rules.md`, `reference/gotchas.md` et `shared/gmail-inbox-traps.md`), Anthropic, Apac
 

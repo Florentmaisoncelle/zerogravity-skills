@@ -18,7 +18,7 @@ Ce workflow n'écrit aucun fichier de lui-même. La réponse de l'étape 8 se ga
 
 ## Avec les workflows voisins
 
-Pour une mission d'IA ou d'automatisation chez un client, c'est `/consultant-ia:implementer-l-ia-en-entreprise` qui porte les livrables (diagnostic, exigences, matrice d'options, business case, plan). Ce workflow-ci n'est pas appelé par elle : elle le cite seulement dans ses frontières, pour une question de stratégie d'entreprise. Il apporte la discipline de décision utile quand un choix se présente en cours de mission : cadrage, vraies options, contre-cas, conditions d'arrêt, synthèse en commençant par la réponse.
+Pour une mission d'IA ou d'automatisation chez un client, c'est `/automatiser-son-entreprise:implementer-l-ia-en-entreprise` qui porte les livrables (diagnostic, exigences, matrice d'options, business case, plan). Ce workflow-ci n'est pas appelé par elle : elle le cite seulement dans ses frontières, pour une question de stratégie d'entreprise. Il apporte la discipline de décision utile quand un choix se présente en cours de mission : cadrage, vraies options, contre-cas, conditions d'arrêt, synthèse en commençant par la réponse.
 
 Quand `/reflechir-a-fond:reflechir-a-fond` est installé :
 
@@ -52,7 +52,7 @@ Les workflows cités ici sont dans le même dépôt (le dépôt s'ajoute une foi
 
 ```text
 /plugin install cadrer-un-chantier@zerogravity
-/plugin install consultant-ia@zerogravity
+/plugin install automatiser-son-entreprise@zerogravity
 /plugin install poser-sa-strategie-marketing@zerogravity
 /plugin install reflechir-a-fond@zerogravity
 ```
@@ -200,5 +200,5 @@ Ce workflow est écrit avec nos mots, à partir de pratiques courantes du consei
 |---|---|
 | Un système, une cause, une architecture, un défaut qui revient | `/reflechir-a-fond:reflechir-a-fond` |
 | Cadrer un chantier neuf avant de le lancer | `/cadrer-un-chantier:cadrer-un-chantier` |
-| Une mission d'IA ou d'automatisation chez un client | `/consultant-ia:implementer-l-ia-en-entreprise` |
+| Une mission d'IA ou d'automatisation chez un client | `/automatiser-son-entreprise:implementer-l-ia-en-entreprise` |
 | Une stratégie marketing (positionnement, canaux, campagnes) | `/poser-sa-strategie-marketing:poser-sa-strategie-marketing` |

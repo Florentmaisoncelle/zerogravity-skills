@@ -106,7 +106,7 @@ Les workflows cités ici sont dans le même dépôt (le dépôt s'ajoute une foi
 ```text
 /plugin install cadrer-un-chantier@zerogravity
 /plugin install creer-une-app@zerogravity
-/plugin install implementer-l-ia-en-entreprise@zerogravity
+/plugin install automatiser-son-entreprise@zerogravity
 /plugin install reflechir-a-fond@zerogravity
 ```
 <!-- prerequis:fin -->

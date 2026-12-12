@@ -1,3 +1,5 @@
+> **Déménagé le 12/12/2026** : ce pack vit désormais dans le dépôt privé `gerer-son-entreprise`, système `prospecter`. Ce dépôt est archivé (lecture seule).
+
 # leadlint
 
 **A linter for B2B lead lists, built for AI agents.** Local, free, deterministic: your lists never leave your machine.

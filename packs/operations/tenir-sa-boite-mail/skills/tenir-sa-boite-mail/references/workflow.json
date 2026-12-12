@@ -1,0 +1,160 @@
+{
+  "format": "workflow-v1",
+  "slug": "tenir-sa-boite-mail",
+  "titre": "Tenir sa boîte mail, du tri au brouillon prêt",
+  "resume": "Sept étapes dans l'ordre : régler sa boîte une fois, trier et dire ce qui attend, répondre vite aux demandes entrantes, écrire dans sa voix, relancer sans harceler, ranger et filtrer, apprendre de ses corrections. Brouillon seulement : la personne envoie.",
+  "metiers": [
+    "operations"
+  ],
+  "commande": "/tenir-sa-boite-mail:tenir-sa-boite-mail",
+  "dossier_etat": "boite-mail/",
+  "etapes": [
+    {
+      "n": 1,
+      "slug": "reglage",
+      "titre": "Régler sa boîte",
+      "rend": "Les règles de tri écrites en phrases, la liste « que faire de chaque libellé », la table « qui reçoit quoi », le profil de voix (vouvoiement, formules, règles d'écriture) et les interdits, validés une fois par la personne.",
+      "regle": "C'est l'unique validation du workflow : elle tombe ici, au premier passage. Sans boîte connectée, on travaille sur des mails collés. Le dossier d'état ne porte aucun nom ni aucune adresse : des numéros (M01, M02, etc.).",
+      "taches": [
+        {
+          "slug": "tenir-sa-boite-mail:regler-sa-boite",
+          "titre": "Régler sa boîte une fois",
+          "competences": [
+            {
+              "nom": "tenir-sa-boite-mail:regler-sa-boite",
+              "role": "par défaut",
+              "pourquoi": "Branche la messagerie ou travaille sur du texte collé, écrit les règles, les libellés, la table de transmission et la voix, puis les fait valider une fois."
+            }
+          ]
+        }
+      ],
+      "fichier": "regles.md"
+    },
+    {
+      "n": 2,
+      "slug": "tri",
+      "titre": "Trier et dire ce qui attend",
+      "rend": "Un brief court des nouveaux mails en trois seaux (à vous, brouillon prêt, traité), rangés par conséquence, avec les promesses enfouies ; un mail « stop » ou « désinscrivez-moi » en tête, ajouté à la liste d'exclusion.",
+      "regle": "Un passage sur les nouveaux mails seulement, jamais tout l'historique. Un libellé range, il ne cache pas : un mail d'une personne, d'un client, un rendez-vous ou une échéance reste dans la boîte. Un doute reste visible. Les mails de clients partent vers /automatiser-son-entreprise:traiter-les-demandes-clients.",
+      "taches": [
+        {
+          "slug": "trier-la-boite-mail",
+          "titre": "Trier la boîte mail",
+          "competences": [
+            {
+              "nom": "tenir-sa-boite-mail:trier-sa-boite",
+              "role": "par défaut",
+              "pourquoi": "Appelle small-business:inbox-manager et ajoute notre surcouche : opposition en tête, rien d'archivé sans oui, des numéros jamais des noms."
+            }
+          ]
+        }
+      ],
+      "fichier": "02-tri.md"
+    },
+    {
+      "n": 3,
+      "slug": "demandes",
+      "titre": "Répondre vite aux demandes entrantes",
+      "rend": "Chaque demande entrante (formulaire, mail, prise de contact) qualifiée en quatre seaux, avec un brouillon de réponse qui propose de vrais créneaux ; une demande chaude signalée à la personne par son canal.",
+      "regle": "La vitesse est dans le brouillon, pas dans l'envoi : la personne envoie. Aucun délai n'est promis tant qu'il n'a pas été mesuré chez le client.",
+      "taches": [
+        {
+          "slug": "tenir-sa-boite-mail:repondre-vite-aux-demandes",
+          "titre": "Répondre vite à une demande entrante",
+          "competences": [
+            {
+              "nom": "tenir-sa-boite-mail:repondre-vite-aux-demandes",
+              "role": "par défaut",
+              "pourquoi": "Appelle small-business:speed-to-lead : quatre seaux, vrais créneaux lus dans l'agenda, journal dans le CRM ; l'alerte passe par le canal du client."
+            }
+          ]
+        }
+      ],
+      "fichier": "03-demandes.md"
+    },
+    {
+      "n": 4,
+      "slug": "voix",
+      "titre": "Écrire dans sa voix",
+      "rend": "Chaque brouillon écrit d'après le profil de voix, dans le fil, sans prix, date ni engagement absent du fil, et sans donnée sensible recopiée.",
+      "regle": "Brouillon seulement, jamais un outil d'envoi du connecteur. Les cas délicats (retard, refus, escalade) passent par /automatiser-son-entreprise:traiter-les-demandes-clients.",
+      "taches": [
+        {
+          "slug": "ecrire-dans-sa-voix",
+          "titre": "Écrire un brouillon dans sa voix",
+          "competences": [
+            {
+              "nom": "tenir-sa-boite-mail:rediger-dans-sa-voix",
+              "role": "par défaut",
+              "pourquoi": "Rédige d'après le profil de voix appris une fois, vouvoiement et formules françaises compris, et vérifie les faits avant de rendre le brouillon."
+            }
+          ]
+        }
+      ],
+      "fichier": "04-brouillons.md"
+    },
+    {
+      "n": 5,
+      "slug": "relances",
+      "titre": "Relancer sans harceler",
+      "rend": "La liste des fils sans réponse, des devis envoyés et des promesses échues, chacun avec un brouillon de relance espacé, arrêté dès une réponse ou une opposition.",
+      "regle": "Les factures impayées ne sont pas ici : /automatiser-son-entreprise:tenir-ses-finances porte la relance et ses mentions légales.",
+      "taches": [
+        {
+          "slug": "tenir-sa-boite-mail:relancer-sans-harceler",
+          "titre": "Relancer un fil resté sans réponse",
+          "competences": [
+            {
+              "nom": "tenir-sa-boite-mail:relancer-sans-harceler",
+              "role": "par défaut",
+              "pourquoi": "Repère les fils à relancer, espace les relances et s'arrête sur une réponse ou une opposition."
+            }
+          ]
+        }
+      ],
+      "fichier": "05-relances.md"
+    },
+    {
+      "n": 6,
+      "slug": "rangement",
+      "titre": "Ranger et filtrer",
+      "rend": "Des filtres et des libellés proposés d'après les expéditeurs automatiques qui reviennent, chacun avec un témoin positif et un négatif, créés seulement après le oui de la personne.",
+      "regle": "Export des filtres avant tout changement, un critère étroit, relecture après. Jamais un archivage décidé sur le seul libellé.",
+      "taches": [
+        {
+          "slug": "tenir-sa-boite-mail:ranger-et-filtrer",
+          "titre": "Proposer des filtres et des libellés",
+          "competences": [
+            {
+              "nom": "tenir-sa-boite-mail:ranger-et-filtrer",
+              "role": "par défaut",
+              "pourquoi": "Propose filtres et libellés avec témoins positif et négatif, export avant, relecture après, jamais sans oui."
+            }
+          ]
+        }
+      ],
+      "fichier": "06-filtres.md"
+    },
+    {
+      "n": 7,
+      "slug": "apprentissage",
+      "titre": "Apprendre de ses corrections",
+      "rend": "Chaque correction de la personne devenue une règle datée, une ligne de journal par passage et une revue de la semaine (ce qui a été corrigé, ce qui a manqué).",
+      "regle": "Une correction s'écrit le jour même dans les règles du réglage (étape 1) : la personne ne corrige jamais deux fois la même chose.",
+      "taches": [
+        {
+          "slug": "tenir-sa-boite-mail:apprendre-de-ses-corrections",
+          "titre": "Transformer une correction en règle",
+          "competences": [
+            {
+              "nom": "tenir-sa-boite-mail:apprendre-de-ses-corrections",
+              "role": "par défaut",
+              "pourquoi": "Écrit chaque correction en règle datée, tient le journal et fait la revue de la semaine."
+            }
+          ]
+        }
+      ],
+      "fichier": "07-corrections.md"
+    }
+  ]
+}

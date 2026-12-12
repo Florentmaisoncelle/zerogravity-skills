@@ -8,7 +8,7 @@ Chaque pack est un workflow de [zerogravity.builders](https://zerogravity.builde
 
 | Pack | Ce que ça fait | Compétences clés |
 |---|---|---|
-| [**automatiser-son-entreprise**](packs/conseil/automatiser-son-entreprise) | Construire, faire tourner et réparer ses automatisations : la boucle complète d'une seule commande (/automatiser-son-entreprise:implementer-l-ia-en-entreprise) vérifie l'installation, cartographie et nettoie le système, trouve et chiffre les opportunités,… [Le workflow sur le site](https://zerogravity.builders/marketplace/workflow/implementer-l-ia-en-entreprise). | `agents-cloud`, `auditer-crm`, `auditer-processus`, `brancher-un-declencheur`, `cadrer-besoin` et 37 autres |
+| [**automatiser-son-entreprise**](packs/conseil/automatiser-son-entreprise) | Construire, faire tourner et réparer ses automatisations : la boucle complète d'une seule commande (/automatiser-son-entreprise:implementer-l-ia-en-entreprise) vérifie l'installation, cartographie et nettoie le système, trouve et chiffre les opportunités,… [Le workflow sur le site](https://zerogravity.builders/marketplace/workflow/implementer-l-ia-en-entreprise). | `agents-cloud`, `apprendre-de-ses-corrections`, `auditer-crm`, `auditer-processus`, `brancher-un-declencheur` et 45 autres |
 | [**cadrer-un-chantier**](packs/conseil/cadrer-un-chantier) | Une stratégie, une méthode, un système ou un produit de zéro : poser le problème, choisir la bonne méthode de réflexion, écrire le plan, l'attaquer, le faire valider une fois, puis lancer. [Le workflow sur le site](https://zerogravity.builders/marketplace/workflow/cadrer-un-chantier). | `/cadrer-un-chantier:cadrer-un-chantier` en 8 étapes : poser-le-probleme → choisir-la-methode → elargir → etudier → ecrire-le-plan → attaquer … |
 | [**decider-une-strategie**](packs/conseil/decider-une-strategie) | Huit étapes de conseil en stratégie pour une décision d'affaires floue (marché, offre, produit, investissement, priorités). [Le workflow sur le site](https://zerogravity.builders/marketplace/workflow/decider-une-strategie). | `/decider-une-strategie:decider-une-strategie` en 8 étapes : nommer-la-decision → structurer → registre-des-preuves → options → lentille → les-vingt-pour-cent … |
 | [**reflechir-a-fond**](packs/conseil/reflechir-a-fond) | Neuf étapes pour transformer un chantier complexe, transversal ou difficile à défaire en décision solide avant d'exécuter. [Le workflow sur le site](https://zerogravity.builders/marketplace/workflow/reflechir-a-fond). | `/reflechir-a-fond:reflechir-a-fond` en 9 étapes : verrouiller → poser-le-probleme → reconstituer → cartographier → descendre → ouvrir … |
@@ -56,6 +56,12 @@ Chaque pack est un workflow de [zerogravity.builders](https://zerogravity.builde
 | Pack | Ce que ça fait | Compétences clés |
 |---|---|---|
 | [**recruter**](packs/rh/recruter) | Cinq étapes dans l'ordre : décider d'embaucher, écrire le paquet de recrutement, trier et répondre à tous les candidats, faire l'offre, préparer l'arrivée. [Le workflow sur le site](https://zerogravity.builders/marketplace/workflow/recruter). | `/recruter:recruter` en 5 étapes : besoin → paquet → trier → offre → arrivee |
+
+### Opérations & projets
+
+| Pack | Ce que ça fait | Compétences clés |
+|---|---|---|
+| [**tenir-sa-boite-mail**](packs/operations/tenir-sa-boite-mail) | Sept étapes dans l'ordre : régler sa boîte une fois, trier et dire ce qui attend, répondre vite aux demandes entrantes, écrire dans sa voix, relancer sans harceler, ranger et filtrer, apprendre de ses corrections. Brouillon seulement : la personne envoie. [Le workflow sur le site](https://zerogravity.builders/marketplace/workflow/tenir-sa-boite-mail). | `apprendre-de-ses-corrections`, `ranger-et-filtrer`, `rediger-dans-sa-voix`, `regler-sa-boite`, `relancer-sans-harceler` et 3 autres |
 
 ### Design & sites web
 

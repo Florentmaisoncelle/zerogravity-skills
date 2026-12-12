@@ -2,7 +2,7 @@
   "format": "workflow-v1",
   "slug": "tenir-ses-finances",
   "titre": "Tenir ses finances : clôturer le mois, payer, encaisser, prévoir",
-  "resume": "Le cycle financier d'un mois en six étapes : poser le cadre une fois, rapprocher le mois et retrouver les factures manquantes, contrôler les factures fournisseurs avant paiement, relancer les impayés, prévoir la trésorerie, remettre le dossier au cabinet comptable. Rien ne se paie, ne s'envoie ni ne se corrige tout seul : chaque paiement, chaque envoi et chaque écriture restent un geste de la personne.",
+  "resume": "Le cycle financier d'un mois en sept étapes : poser le cadre une fois, rapprocher le mois et retrouver les factures manquantes, contrôler les factures fournisseurs avant paiement, relancer les impayés, prévoir la trésorerie, remettre le dossier au cabinet comptable, préparer la TVA et la facture électronique. Rien ne se paie, ne s'envoie ni ne se corrige tout seul : chaque paiement, chaque envoi et chaque écriture restent un geste de la personne.",
   "metiers": [
     "finance"
   ],
@@ -39,7 +39,7 @@
           "titre": "Rapprocher le mois et signaler les écarts",
           "competences": [
             {
-              "nom": "small-business:month-end-prep",
+              "nom": "automatiser-son-entreprise:month-end-prep",
               "pourquoi": "Rapproche le grand livre des encaissements de PayPal, Stripe, Square et Shopify, signale les écritures non catégorisées, les doublons suspects et les pièces manquantes, et ne corrige rien elle-même. S'arrête pour accord avant d'écrire le récit du mois, qui relève de l'étape 6."
             }
           ]
@@ -60,7 +60,7 @@
           "titre": "Lire, imputer et rapprocher les factures",
           "competences": [
             {
-              "nom": "small-business:ap-processor",
+              "nom": "automatiser-son-entreprise:ap-processor",
               "pourquoi": "Lit les factures reçues par e-mail, en PDF ou en photo, les dédoublonne, en extrait les champs, les impute d'après l'historique du fournisseur, les rapproche du bon de commande et du bon de réception, puis demande deux accords séparés, l'imputation et le plan de paiement. Ne paie jamais, et n'agit sur aucun changement de coordonnées bancaires."
             }
           ]
@@ -87,7 +87,7 @@
           "titre": "Préparer les relances",
           "competences": [
             {
-              "nom": "small-business:invoice-chase",
+              "nom": "automatiser-son-entreprise:invoice-chase",
               "pourquoi": "Part des créances échues du logiciel comptable ou d'un export, les recoupe avec les paiements récents, note le profil de chaque client, rédige un seul message par client dans le ton qui convient et attend un accord par lot avant d'envoyer quoi que ce soit."
             }
           ]
@@ -114,7 +114,7 @@
           "titre": "Faire la prévision à 30, 60 et 90 jours",
           "competences": [
             {
-              "nom": "small-business:cash-flow-snapshot",
+              "nom": "automatiser-son-entreprise:cash-flow-snapshot",
               "pourquoi": "Lit les créances, les dettes, les délais de paiement passés et les coûts fixes, puis rend une prévision à 30, 60 et 90 jours avec bandes d'incertitude et risques nommés. Demande le solde de départ au lieu de le supposer."
             }
           ]
@@ -134,14 +134,76 @@
       "rend": "Le récit du mois en langage clair, le dossier de clôture (rapprochement, points ouverts, prévision) et le message d'envoi au cabinet, rédigé et montré. L'envoi est un geste de la personne.",
       "fichier": "06-cabinet.md",
       "regle": "Point d'arrêt avant le récit : le bilan de l'étape 2 est montré et accepté (points traités ou explicitement sautés) avant que le moindre résumé s'écrive. Récit du mois en langage clair, 150 à 250 mots : une phrase d'ouverture chiffrée en euros, ce qui a fait le chiffre d'affaires, la marge, les dépenses qui ont bougé de plus de 10 % d'un mois à l'autre, le résultat comparé au mois précédent, un à trois points de vigilance. Dossier de clôture : le tableau de l'étape 2, les points encore ouverts et la prévision de l'étape 5, sans numéro de compte complet ni détail de paie par personne. Quand l'étape 2 est faite, on ne demande pas à la compétence de refaire le rapprochement : on lui donne `02-cloture.md` et on reprend à son récit et à son dossier. Le message au cabinet est rédigé, montré, puis attend l'accord ; une fois la personne l'ayant envoyé, le mois entre au registre, section « Mois déposés », avec sa date. On ne clôture jamais un mois déjà déposé : si le registre le dit, l'étape s'arrête et on demande au cabinet ce qui peut encore se corriger. L'étape reste en attente tant que le message n'est pas accepté, puis tant que l'envoi n'est pas confirmé.",
-      "manque": "la déclaration de TVA, les écritures de paie et le bilan annuel : le cabinet comptable s'en charge, les compétences citées ne les préparent pas.",
+      "manque": "les écritures de paie et le bilan annuel : le cabinet comptable s'en charge, les compétences citées ne les préparent pas. La TVA se prépare à l'étape 7.",
       "competences": [
         {
-          "nom": "small-business:close-month",
+          "nom": "automatiser-son-entreprise:close-month",
           "role": "par défaut",
           "pourquoi": "Enchaîne la clôture, la prévision faite sur les livres clos et la mise en forme du dossier, s'arrête avant le résumé tant que les points ne sont pas traités, et rédige l'envoi au cabinet sans l'envoyer. Écrite pour des logiciels comptables anglo-saxons : sans eux, elle part des exports que la personne dépose."
         }
       ]
+    },
+    {
+      "n": 7,
+      "slug": "tva",
+      "titre": "Préparer la TVA et la facture électronique",
+      "fichier": "07-tva.md",
+      "rend": "La déclaration de TVA du mois ou du trimestre préparée case par case, les factures émises contrôlées (mentions obligatoires), le point sur la facture électronique (réception dès le 01/09/2026, émission des PME le 01/09/2027) et le calendrier des échéances des prochains mois.",
+      "regle": "La TVA se prépare sur un mois rapproché (étape 2 faite ou sautée), jamais sur un relevé brut. La déclaration se dépose par la personne ou le cabinet sur impots.gouv : le workflow la prépare, il ne la dépose pas. Chaque montant renvoie à la facture ou à l'écriture qui le porte ; un écart avec la déclaration précédente se signale.",
+      "competences": [],
+      "cas": [],
+      "manque": "la comptabilité française complète (plan comptable, FEC, liasse, clôture annuelle) : Paperasse (romainsimon/paperasse, 2 663 étoiles, MIT) la couvre, à installer à part avec `claude plugin install paperasse --marketplace romainsimon/paperasse` ; ses scripts appellent des services en ligne (Qonto, Stripe, Pennylane), d'où le choix de ne pas l'embarquer sans l'avoir relu. Un client chez Qonto peut aussi brancher le connecteur officiel https://mcp.qonto.com/mcp et les compétences de qonto/skills (MIT).",
+      "taches": [
+        {
+          "slug": "preparer-la-declaration-de-tva",
+          "titre": "Préparer la déclaration de TVA",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:tva-ca3-fr",
+              "role": "par défaut",
+              "pourquoi": "Prépare la déclaration mensuelle ou trimestrielle (CA3) case par case, avec les pièges courants.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "controler-une-facture",
+          "titre": "Contrôler une facture émise",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:facture-conforme-fr",
+              "role": "par défaut",
+              "pourquoi": "Vérifie qu'une facture porte toutes les mentions obligatoires avant de l'envoyer.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "preparer-la-facture-electronique",
+          "titre": "Se préparer à la facture électronique",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:facturation-electronique-2026",
+              "role": "par défaut",
+              "pourquoi": "Dit si et quand l'entreprise est concernée par la facture électronique et ce qu'il faut préparer.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "tenir-le-calendrier-des-echeances",
+          "titre": "Tenir le calendrier des échéances",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:calendrier-obligations-fr",
+              "role": "par défaut",
+              "pourquoi": "Liste les échéances fiscales et sociales des prochains mois.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "mis_a_jour": "2026-12-12"
 }

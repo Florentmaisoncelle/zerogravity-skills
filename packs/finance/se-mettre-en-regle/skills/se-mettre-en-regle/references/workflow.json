@@ -1,0 +1,162 @@
+{
+  "format": "workflow-v1",
+  "slug": "se-mettre-en-regle",
+  "titre": "Se mettre en règle : site, CGV, données personnelles, contrats",
+  "resume": "Six étapes pour qu'une petite entreprise française soit en règle sur ce qu'on lui demande le plus souvent : le cadre, les mentions légales du site, les conditions générales de vente, le registre des données personnelles, les contrats et le droit de prospecter. Chaque étape rend un contrôle point par point et la liste de ce qui reste à corriger ; rien ne se publie ni ne se signe sans la personne.",
+  "commande": "/router-se-mettre-en-regle",
+  "routeur": "router-se-mettre-en-regle",
+  "metiers": [
+    "finance"
+  ],
+  "moment": "demarrer",
+  "dossier_etat": "en-regle/",
+  "mis_a_jour": "2026-12-12",
+  "etapes": [
+    {
+      "n": 1,
+      "slug": "cadre",
+      "titre": "Poser le cadre (une seule fois)",
+      "fichier": "01-cadre.md",
+      "rend": "Le cadre : forme de l'entreprise, clients professionnels ou particuliers, site web ou non, données personnelles traitées, contrats en cours.",
+      "regle": "Une question à la fois, une réponse par défaut proposée. Rien ne se cherche en ligne sur l'entreprise sans son accord.",
+      "competences": [],
+      "taches": [],
+      "cas": [],
+      "manque": "aucune compétence publique ne pose ce cadre : la méthode du SKILL.md le décrit."
+    },
+    {
+      "n": 2,
+      "slug": "site",
+      "titre": "Vérifier les mentions légales du site",
+      "fichier": "02-site.md",
+      "rend": "La page des mentions légales contrôlée mention par mention : présent, absent, à corriger, avec l'article qui l'exige.",
+      "regle": "On lit la page publiée, jamais un brouillon supposé. Une mention manquante se liste avec son texte à ajouter ; la page ne se modifie pas sans la personne.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "controler-les-mentions-legales",
+          "titre": "Contrôler les mentions légales",
+          "competences": [
+            {
+              "nom": "se-mettre-en-regle:mentions-legales-site-fr",
+              "role": "par défaut",
+              "pourquoi": "Liste les mentions obligatoires selon la forme de l'entreprise et l'activité, et dit ce qui manque.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ],
+      "cas": []
+    },
+    {
+      "n": 3,
+      "slug": "cgv",
+      "titre": "Vérifier ses conditions générales de vente",
+      "fichier": "03-cgv.md",
+      "rend": "Les CGV contrôlées clause par clause (professionnels, particuliers ou les deux) : présente, absente ou non conforme, avec la correction proposée.",
+      "regle": "Les CGV entre professionnels et avec des particuliers ne portent pas les mêmes clauses obligatoires : on le tranche d'abord. Le taux des pénalités se compare au plancher légal du semestre.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "controler-les-cgv",
+          "titre": "Contrôler les CGV",
+          "competences": [
+            {
+              "nom": "se-mettre-en-regle:cgv-conformes-fr",
+              "role": "par défaut",
+              "pourquoi": "Contrôle des CGV avant de les publier ou de les signer, clause par clause, avec les pièges courants.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ],
+      "cas": []
+    },
+    {
+      "n": 4,
+      "slug": "donnees",
+      "titre": "Tenir le registre des données personnelles",
+      "fichier": "04-donnees.md",
+      "rend": "Le registre des traitements (article 30 du RGPD) : chaque traitement, sa finalité, ses données, ses destinataires, sa durée de conservation.",
+      "regle": "Un traitement par ligne, sans nom de personne. Un outil en ligne utilisé (CRM, messagerie, paie) est un traitement ou un sous-traitant à lister.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "tenir-le-registre",
+          "titre": "Tenir le registre RGPD",
+          "competences": [
+            {
+              "nom": "se-mettre-en-regle:rgpd-registre-traitements-fr",
+              "role": "par défaut",
+              "pourquoi": "Dit si l'entreprise doit tenir un registre, puis le remplit traitement par traitement.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ],
+      "cas": [],
+      "manque": "l'audit RGPD complet d'un site (cookies, bandeau) et l'analyse d'un contrat de sous-traitance (DPA) existent chez lawve-ai (awesome-legal-skills, 1 015 étoiles), sous licence AGPL-3.0 : à installer à part, jamais embarqués."
+    },
+    {
+      "n": 5,
+      "slug": "contrats",
+      "titre": "Négocier et relire ses contrats",
+      "fichier": "05-contrats.md",
+      "rend": "Pour chaque contrat : ce qu'on demande, ce qu'on cède, la marge de négociation et les clauses à risque.",
+      "regle": "Une remise ou un délai se négocie contre une contrepartie écrite. Un contrat important passe par un avocat : le workflow prépare la relecture, il ne la remplace pas.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "negocier-un-contrat",
+          "titre": "Négocier un contrat",
+          "competences": [
+            {
+              "nom": "se-mettre-en-regle:negocier-un-contrat",
+              "role": "par défaut",
+              "pourquoi": "Prépare une négociation de prix ou de contrat face à un client qui pèse lourd : concessions, contreparties, limites.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "relire-un-contrat",
+          "titre": "Relire un contrat",
+          "competences": [
+            {
+              "nom": "legal:review-contract",
+              "role": "autre choix",
+              "pourquoi": "Relit un contrat clause par clause et signale les risques (pensé pour le droit américain : à croiser avec un conseil français).",
+              "source": "Anthropic, anthropics/knowledge-work-plugins (37 926 étoiles, Apache 2.0, https://github.com/anthropics/knowledge-work-plugins), plugin legal à installer à part",
+              "maison": "conclure-une-vente"
+            }
+          ]
+        }
+      ],
+      "cas": []
+    },
+    {
+      "n": 6,
+      "slug": "prospection",
+      "titre": "Prospecter dans les règles",
+      "fichier": "06-prospection.md",
+      "rend": "Pour chaque campagne prévue (e-mail, téléphone, LinkedIn) : le droit de contacter ou non, la mention d'opposition à mettre, la base légale.",
+      "regle": "Un professionnel et un particulier ne se prospectent pas sous les mêmes règles. Une opposition reçue s'applique tout de suite et partout.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "verifier-le-droit-de-contacter",
+          "titre": "Vérifier le droit de contacter",
+          "competences": [
+            {
+              "nom": "se-mettre-en-regle:droit-de-contacter-fr",
+              "role": "par défaut",
+              "pourquoi": "Dit si l'on peut contacter ce prospect par ce canal, et avec quelle mention, avant une campagne.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ],
+      "cas": []
+    }
+  ]
+}

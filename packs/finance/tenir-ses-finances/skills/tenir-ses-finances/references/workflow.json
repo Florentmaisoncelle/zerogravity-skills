@@ -1,0 +1,209 @@
+{
+  "format": "workflow-v1",
+  "slug": "tenir-ses-finances",
+  "titre": "Tenir ses finances : clôturer le mois, payer, encaisser, prévoir",
+  "resume": "Le cycle financier d'un mois en sept étapes : poser le cadre une fois, rapprocher le mois et retrouver les factures manquantes, contrôler les factures fournisseurs avant paiement, relancer les impayés, prévoir la trésorerie, remettre le dossier au cabinet comptable, préparer la TVA et la facture électronique. Rien ne se paie, ne s'envoie ni ne se corrige tout seul : chaque paiement, chaque envoi et chaque écriture restent un geste de la personne.",
+  "metiers": [
+    "finance"
+  ],
+  "commande": "/tenir-ses-finances:tenir-ses-finances",
+  "dossier_etat": "finances/AAAA-MM/",
+  "etapes": [
+    {
+      "n": 1,
+      "slug": "cadre",
+      "titre": "Poser le cadre (une seule fois)",
+      "rend": "Le cadre de l'entreprise : l'outil comptable ou les relevés disponibles, la banque, le cabinet comptable, la tolérance d'écart, le seuil de pièce manquante, la décision sur les pénalités de retard, l'horizon de la prévision.",
+      "fichier": "01-cadre.md",
+      "regle": "Une fois pour toute l'entreprise, jamais refait chaque mois : le cadre ne s'archive pas, il reste avec le registre. C'est l'unique validation du workflow : la personne valide le cadre avant le premier mois, sa validation s'écrit en tête de `01-cadre.md` (« Validé le AAAA-MM-JJ par <fonction> ») et au journal ; sans elle, l'étape reste en attente. Les réglages chiffrés vivent dans la section « Réglages » de `registre.md`, avec leur date, et nulle part ailleurs : la tolérance d'écart entre une facture et son bon de commande (par exemple 5 € ou 1 % du montant, le plus petit des deux) et le seuil de pièce manquante (par exemple toute dépense au-dessus de 25 € sans facture). Ce sont des points de départ à ajuster avec le cabinet comptable : sans tolérance fixée, les contrôles bloquent un simple arrondi. Le fichier de l'étape écrit le reste : l'outil comptable ou les relevés (CSV, OFX, PDF, photo), le nom de la banque (jamais un numéro de compte), la fonction du cabinet comptable et sa façon de recevoir le dossier, la décision de réclamer ou non les pénalités de retard et l'indemnité de 40 € à un client en retard, l'horizon de la prévision (90 jours par défaut). Ni coordonnées bancaires, ni identifiants, ni nom de personne dans ces fichiers.",
+      "manque": "aucune compétence publique ne fixe ces réglages : la méthode du SKILL.md les décrit.",
+      "competences": []
+    },
+    {
+      "n": 2,
+      "slug": "cloture",
+      "titre": "Rapprocher le mois et retrouver les factures manquantes",
+      "rend": "Le mois rapproché : écritures non catégorisées ou non rapprochées, écarts avec les encaissements des processeurs de paiement, doublons suspects décidés, dépenses sans pièce, factures fournisseurs manquantes retrouvées, relancées ou reportées.",
+      "fichier": "02-cloture.md",
+      "regle": "Un mois terminé seulement : un mois en cours se signale en tête du fichier (« clôture provisoire, à refaire ») et ne se traite qu'à la demande. Jamais sur un mois déjà déposé au cabinet : la section « Mois déposés » du registre le dit. Dans l'ordre : choisir le mois ; importer le relevé (CSV, OFX, PDF ou photo) quand il n'y a pas de connexion bancaire ; catégoriser les tiers sans catégorie, qui bloquent la clôture ; lister les écritures non catégorisées ou non rapprochées ; comparer les encaissements des processeurs de paiement au relevé, net contre net (un écart sous 0,50 se note, à partir de 0,50 il se signale) ; repérer les doublons suspects (même montant à 0,01 près, même tiers, moins de 5 jours d'écart), que la personne décide un par un ; lister les dépenses réglées sans facture avec leur montant, dont toute dépense supérieure à 25 sans pièce ; choisir avec la personne les fournisseurs à relancer, puis aller chercher la facture sur leur portail de facturation. Ces seuils (0,50 ; 0,01 ; 25) sont ceux de la compétence et s'entendent dans la devise de l'entreprise, l'euro. Aucun point n'est corrigé automatiquement : la personne ou le cabinet corrige dans l'outil comptable. Rien ne part seul : une relance de fournisseur est rédigée, montrée, puis attend l'accord. Le suivi s'écrit en tête du fichier, un point par ligne (code E01, E02…, nature, montant, code du tiers, statut parmi : à traiter, décidé, relancé, reçu, reporté, sans objet). Un point d'arrêt avant la suite : le bilan (traités, à traiter, sautés) est montré, et chaque point ouvert est traité ou sauté explicitement. Une facture qui n'est pas arrivée à la clôture passe au registre, section « Pièces manquantes reportées », avec la date de la prochaine relance : elle sort de l'étape.",
+      "manque": "la TVA et le plan comptable français : la compétence citée est écrite pour des logiciels et des habitudes anglo-saxons et ne les traite pas ; la déclaration de TVA et les écritures restent au cabinet comptable. Sans connexion à un logiciel comptable, elle demande deux exports (le compte de résultat et le détail des écritures).",
+      "taches": [
+        {
+          "slug": "retrouver-les-factures-manquantes",
+          "titre": "Retrouver les factures manquantes",
+          "competences": [],
+          "manque": "méthode reformulée d'après le « Missing invoice sweep » de Well (Emma Guetta), qui demande un compte Well : aucune compétence à installer pour ce geste."
+        },
+        {
+          "slug": "rapprocher-et-signaler",
+          "titre": "Rapprocher le mois et signaler les écarts",
+          "competences": [
+            {
+              "nom": "tenir-ses-finances:month-end-prep",
+              "pourquoi": "Rapproche le grand livre des encaissements de PayPal, Stripe, Square et Shopify, signale les écritures non catégorisées, les doublons suspects et les pièces manquantes, et ne corrige rien elle-même. S'arrête pour accord avant d'écrire le récit du mois, qui relève de l'étape 6."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "fournisseurs",
+      "titre": "Contrôler les factures fournisseurs avant paiement",
+      "rend": "Les factures du mois dédoublonnées, lues, imputées et rapprochées du bon de commande, la liste « à payer » et la liste « bloquée » avec une question rédigée pour chaque blocage, un plan de paiement proposé et jamais exécuté.",
+      "fichier": "03-fournisseurs.md",
+      "regle": "Dédoublonner d'abord : la même facture reçue par e-mail, par portail et sur un relevé n'en fait qu'une, et la payer deux fois est l'erreur qu'on cherche à éviter. Un RIB ou un bénéficiaire différent de la fiche du fournisseur, ou un message qui presse de payer, se vérifie par téléphone au numéro déjà connu, et ne se traite jamais sur la foi du message. Les champs se lisent un par un : un champ illisible reste vide et nommé (fournisseur, numéro de facture), jamais arrondi à quelque chose de plausible. L'imputation suit l'historique du fournisseur ; un cas incertain va dans la liste « à trancher », avec le code proposé et la raison. Le rapprochement entre la facture, le bon de commande et le bon de réception signale les écarts de prix et de quantité ; l'absence de bon de commande n'est pas une erreur, elle se note. La veille de chaque paiement, deux listes : « à payer » (écart dans la tolérance du registre) et « bloquée », avec pour chaque blocage ce qui ne correspond pas, de combien, et une question à poser au fournisseur, rédigée mais non envoyée. Sans tolérance fixée, le contrôle bloque un arrondi ; sans bon de réception, il ne vérifie pas que la marchandise est arrivée. Deux accords séparés : l'imputation d'abord, le plan de paiement ensuite, et approuver l'un n'approuve pas l'autre. Jamais de paiement automatique, même pour une facture récurrente déjà approuvée. Jamais un numéro de compte complet : les quatre derniers chiffres et le nom de la banque. Les factures s'écrivent par code (FA01…) et les fournisseurs par code (FO01…) ; les noms restent dans l'outil de la personne. Un délai de paiement convenu qui dépasse 60 jours après la date de la facture (ou 45 jours fin de mois, seulement si le contrat le dit expressément) est signalé : article L441-10 I du Code de commerce, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392, version en vigueur depuis le 26/04/2019, ouvert le 08/11/2026 ; les délais particuliers de certains secteurs sont à vérifier avec le cabinet comptable. L'étape reste en attente tant que la personne n'a pas tranché les factures « à trancher » et les blocages, puis donné ses deux accords.",
+      "manque": "la comptabilisation française (plan comptable, TVA déductible) et le virement lui-même : la compétence prépare une imputation et une proposition de paiement, elle ne paie rien. Le paiement et la saisie dans l'outil comptable restent le geste de la personne ou du cabinet.",
+      "taches": [
+        {
+          "slug": "lire-imputer-rapprocher",
+          "titre": "Lire, imputer et rapprocher les factures",
+          "competences": [
+            {
+              "nom": "tenir-ses-finances:ap-processor",
+              "pourquoi": "Lit les factures reçues par e-mail, en PDF ou en photo, les dédoublonne, en extrait les champs, les impute d'après l'historique du fournisseur, les rapproche du bon de commande et du bon de réception, puis demande deux accords séparés, l'imputation et le plan de paiement. Ne paie jamais, et n'agit sur aucun changement de coordonnées bancaires."
+            }
+          ]
+        },
+        {
+          "slug": "liste-a-payer-et-liste-bloquee",
+          "titre": "Dresser la liste à payer et la liste bloquée la veille du paiement",
+          "competences": [],
+          "manque": "méthode reformulée d'après l'« Invoice Checker » d'Anthony Whitaker (sans licence déclarée) : aucune compétence à installer pour ce geste."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "slug": "relances",
+      "titre": "Relancer les impayés",
+      "rend": "Les créances échues classées par tranche de retard, recoupées avec les paiements récents, un brouillon par client qui regroupe ses factures, la liste des appels à passer pour les retards de 45 jours et plus. Rien n'est envoyé.",
+      "fichier": "04-relances.md",
+      "regle": "On part des créances échues. Tranches de retard depuis l'échéance : courant (pas encore échu), 1 à 30, 31 à 60, 61 à 90, plus de 90 jours ; une facture sans date d'échéance se liste à part, jamais datée à partir de son émission. Recouper avec les paiements des 14 derniers jours : « possiblement payé, à vérifier » sort de la file ; vérifier aussi les paiements non lettrés et les avoirs avant d'appeler. Le profil du client (bon payeur, parfois en retard, retard récurrent), tiré de l'historique, règle le ton. Un seul message par client, qui regroupe ses factures. Cadence : un rappel aimable dès 7 jours de retard, une note plus ferme qui demande une date de paiement dès 21 jours, un appel dès 45 jours (pas de message écrit : l'appel se prépare avec l'historique et une phrase d'ouverture). Jamais deux relances au même client dans la même semaine, tous lots confondus ; chaque appel sur l'argent est noté au registre avec sa date, sinon la règle ne le voit pas. Un litige ouvert ne se relance pas : il se liste à part. Le workflow montre le tableau, puis chaque brouillon ; rien ne part sans l'accord de la personne, un accord vaut pour un lot, et ajouter un client ou changer un texte après coup ouvre un nouveau lot. Le fichier de l'étape garde des clients par code (CL01…) et des textes sans nom de personne ; les brouillons nominatifs vivent dans la conversation et la boîte de la personne. Un message ne parle de pénalités ou d'indemnité que si le cadre le décide. Repères France, ouverts le 08/11/2026 : les pénalités de retard sont exigibles le lendemain de la date de règlement portée sur la facture, sans rappel, à un taux d'au moins trois fois le taux d'intérêt légal (par défaut, le taux de la dernière opération de refinancement de la BCE majoré de 10 points) et le professionnel en retard doit de plein droit une indemnité forfaitaire de recouvrement, qu'on ne peut pas invoquer quand une procédure collective interdit le paiement (article L441-10 II du Code de commerce, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392) ; cette indemnité est de 40 € (article D441-5, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043197457, en vigueur depuis le 27/02/2021). Les mentions obligatoires sur la facture et les conditions de vente sont à vérifier avec le cabinet comptable. L'étape reste en attente tant que les envois et les appels ne sont pas confirmés.",
+      "manque": "l'envoi lui-même et l'appel : la personne envoie depuis sa messagerie et téléphone. La compétence citée ne rédige que des rappels : une mise en demeure ou un recours relève d'un juriste ou d'un commissaire de justice.",
+      "taches": [
+        {
+          "slug": "preparer-les-relances",
+          "titre": "Préparer les relances",
+          "competences": [
+            {
+              "nom": "tenir-ses-finances:invoice-chase",
+              "pourquoi": "Part des créances échues du logiciel comptable ou d'un export, les recoupe avec les paiements récents, note le profil de chaque client, rédige un seul message par client dans le ton qui convient et attend un accord par lot avant d'envoyer quoi que ce soit."
+            }
+          ]
+        },
+        {
+          "slug": "classer-les-retards-et-fixer-la-cadence",
+          "titre": "Classer les retards et fixer la cadence",
+          "competences": [],
+          "manque": "tranches de retard reformulées d'après la « Receivables aging » de Well, cadence d'après les « Collections » d'Anthony Whitaker (aucune des deux sources ne déclare de licence) : aucune compétence à installer pour ce geste."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "tresorerie",
+      "titre": "Prévoir la trésorerie",
+      "rend": "Une prévision à 30, 60 et 90 jours avec des bandes d'incertitude, au plus cinq risques nommés, le solde d'ouverture établi et daté, et la liste des sources lues.",
+      "fichier": "05-tresorerie.md",
+      "regle": "Le solde d'ouverture s'établit, il ne se suppose jamais : lu sur un relevé ou donné par la personne avec sa date. Sans solde sûr, la prévision s'intitule « variation seulement » et ne dit rien de la trésorerie disponible. Un compte illisible fait du total un plancher, et la ligne le dit ; une lecture vide ne vaut pas zéro. Les cartes et les prêts sont exclus du solde par défaut, choix à confirmer. Le délai moyen de paiement de chaque client et sa dispersion se calculent sur ses 6 à 12 derniers paiements ; avec moins de 3 paiements, on prend la moyenne de tous les clients et une bande de plus ou moins 30 %. Trois fenêtres : 0 à 30, 31 à 60 et 61 à 90 jours. Au plus cinq risques, nommés, les plus lourds en euros d'abord. L'autonomie (le solde divisé par la dépense mensuelle moyenne) ne retire pas les engagements à venir, comme les factures fournisseurs à payer ou la paie : on le dit à côté du chiffre. Les chiffres viennent du mois rapproché (étape 2), des factures à payer (étape 3) et des relances en cours (étape 4). Ce n'est pas un conseil comptable : à vérifier avec le cabinet avant toute décision de financement. Un horizon de 13 semaines est possible si la personne le demande, avec la même règle découpée semaine par semaine ; aucune autre méthode à 13 semaines n'est reprise ici. L'étape reste en attente tant que le solde d'ouverture n'est pas donné.",
+      "manque": "aucune lecture automatique des comptes bancaires français : sans connexion à un logiciel comptable ou à une banque, la compétence part d'un export ou d'un relevé que la personne dépose.",
+      "taches": [
+        {
+          "slug": "faire-la-prevision",
+          "titre": "Faire la prévision à 30, 60 et 90 jours",
+          "competences": [
+            {
+              "nom": "tenir-ses-finances:cash-flow-snapshot",
+              "pourquoi": "Lit les créances, les dettes, les délais de paiement passés et les coûts fixes, puis rend une prévision à 30, 60 et 90 jours avec bandes d'incertitude et risques nommés. Demande le solde de départ au lieu de le supposer."
+            }
+          ]
+        },
+        {
+          "slug": "etablir-le-solde-et-lire-les-comptes",
+          "titre": "Établir le solde de départ et lire les comptes",
+          "competences": [],
+          "manque": "garde-fous reformulés d'après les « Cash position » et « Runway » de Well (Well App Inc., sans licence déclarée) : aucune compétence à installer pour ce geste."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "slug": "cabinet",
+      "titre": "Remettre le dossier du mois au cabinet comptable",
+      "rend": "Le récit du mois en langage clair, le dossier de clôture (rapprochement, points ouverts, prévision) et le message d'envoi au cabinet, rédigé et montré. L'envoi est un geste de la personne.",
+      "fichier": "06-cabinet.md",
+      "regle": "Point d'arrêt avant le récit : le bilan de l'étape 2 est montré et accepté (points traités ou explicitement sautés) avant que le moindre résumé s'écrive. Récit du mois en langage clair, 150 à 250 mots : une phrase d'ouverture chiffrée en euros, ce qui a fait le chiffre d'affaires, la marge, les dépenses qui ont bougé de plus de 10 % d'un mois à l'autre, le résultat comparé au mois précédent, un à trois points de vigilance. Dossier de clôture : le tableau de l'étape 2, les points encore ouverts et la prévision de l'étape 5, sans numéro de compte complet ni détail de paie par personne. Quand l'étape 2 est faite, on ne demande pas à la compétence de refaire le rapprochement : on lui donne `02-cloture.md` et on reprend à son récit et à son dossier. Le message au cabinet est rédigé, montré, puis attend l'accord ; une fois la personne l'ayant envoyé, le mois entre au registre, section « Mois déposés », avec sa date. On ne clôture jamais un mois déjà déposé : si le registre le dit, l'étape s'arrête et on demande au cabinet ce qui peut encore se corriger. L'étape reste en attente tant que le message n'est pas accepté, puis tant que l'envoi n'est pas confirmé.",
+      "manque": "les écritures de paie et le bilan annuel : le cabinet comptable s'en charge, les compétences citées ne les préparent pas. La TVA se prépare à l'étape 7.",
+      "competences": [
+        {
+          "nom": "tenir-ses-finances:close-month",
+          "role": "par défaut",
+          "pourquoi": "Enchaîne la clôture, la prévision faite sur les livres clos et la mise en forme du dossier, s'arrête avant le résumé tant que les points ne sont pas traités, et rédige l'envoi au cabinet sans l'envoyer. Écrite pour des logiciels comptables anglo-saxons : sans eux, elle part des exports que la personne dépose."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "slug": "tva",
+      "titre": "Préparer la TVA et la facture électronique",
+      "fichier": "07-tva.md",
+      "rend": "La déclaration de TVA du mois ou du trimestre préparée case par case, les factures émises contrôlées (mentions obligatoires), le point sur la facture électronique (réception dès le 01/09/2026, émission des PME le 01/09/2027) et le calendrier des échéances des prochains mois.",
+      "regle": "La TVA se prépare sur un mois rapproché (étape 2 faite ou sautée), jamais sur un relevé brut. La déclaration se dépose par la personne ou le cabinet sur impots.gouv : le workflow la prépare, il ne la dépose pas. Chaque montant renvoie à la facture ou à l'écriture qui le porte ; un écart avec la déclaration précédente se signale.",
+      "competences": [],
+      "cas": [],
+      "manque": "la comptabilité française complète (plan comptable, FEC, liasse, clôture annuelle) : Paperasse (romainsimon/paperasse, 2 663 étoiles, MIT) la couvre, à installer à part avec `claude plugin install paperasse --marketplace romainsimon/paperasse` ; ses scripts appellent des services en ligne (Qonto, Stripe, Pennylane), d'où le choix de ne pas l'embarquer sans l'avoir relu. Un client chez Qonto peut aussi brancher le connecteur officiel https://mcp.qonto.com/mcp et les compétences de qonto/skills (MIT).",
+      "taches": [
+        {
+          "slug": "preparer-la-declaration-de-tva",
+          "titre": "Préparer la déclaration de TVA",
+          "competences": [
+            {
+              "nom": "tenir-ses-finances:tva-ca3-fr",
+              "role": "par défaut",
+              "pourquoi": "Prépare la déclaration mensuelle ou trimestrielle (CA3) case par case, avec les pièges courants.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "controler-une-facture",
+          "titre": "Contrôler une facture émise",
+          "competences": [
+            {
+              "nom": "tenir-ses-finances:facture-conforme-fr",
+              "role": "par défaut",
+              "pourquoi": "Vérifie qu'une facture porte toutes les mentions obligatoires avant de l'envoyer.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "preparer-la-facture-electronique",
+          "titre": "Se préparer à la facture électronique",
+          "competences": [
+            {
+              "nom": "tenir-ses-finances:facturation-electronique-2026",
+              "role": "par défaut",
+              "pourquoi": "Dit si et quand l'entreprise est concernée par la facture électronique et ce qu'il faut préparer.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "tenir-le-calendrier-des-echeances",
+          "titre": "Tenir le calendrier des échéances",
+          "competences": [
+            {
+              "nom": "tenir-ses-finances:calendrier-obligations-fr",
+              "role": "par défaut",
+              "pourquoi": "Liste les échéances fiscales et sociales des prochains mois.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mis_a_jour": "2026-12-12"
+}

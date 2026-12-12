@@ -1,0 +1,246 @@
+{
+  "format": "workflow-v1",
+  "slug": "employer-en-france",
+  "titre": "Employer en France : embaucher, payer, tenir ses obligations",
+  "resume": "Six étapes pour employer un salarié en France sans se tromper : préparer la première embauche (dont la DPAE), écrire le contrat, vérifier le salaire et la fiche de paie, gérer congés et protection sociale, tenir les obligations de chaque année, et se séparer dans les règles. Le calcul de la paie lui-même reste au logiciel de paie ou au cabinet.",
+  "commande": "/router-employer-en-france",
+  "routeur": "router-employer-en-france",
+  "metiers": [
+    "rh"
+  ],
+  "moment": "faire-tourner",
+  "dossier_etat": "employer/",
+  "mis_a_jour": "2026-12-12",
+  "etapes": [
+    {
+      "n": 1,
+      "slug": "premiere-embauche",
+      "titre": "Préparer l'embauche",
+      "fichier": "01-premiere-embauche.md",
+      "rend": "La liste de ce qu'il faut faire avant le premier jour : DPAE à l'Urssaf, affiliations, registre du personnel, visite d'information, convention collective, et ce que change le passage de 11 ou 50 salariés.",
+      "regle": "La DPAE se fait avant la prise de poste, au plus tôt huit jours avant (article R1221-4). Chaque démarche porte sa date limite.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "embaucher-son-premier-salarie",
+          "titre": "Embaucher son premier salarié",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:premiere-embauche-fr",
+              "role": "par défaut",
+              "pourquoi": "Déroule la première embauche dans l'ordre, DPAE comprise, avec les pièges des créateurs.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "franchir-un-seuil",
+          "titre": "Franchir 11 ou 50 salariés",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:seuils-effectif-11-50-fr",
+              "role": "par défaut",
+              "pourquoi": "Dit ce qui change en passant 11 puis 50 salariés et quand cela s'applique.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ],
+      "cas": [],
+      "manque": "la DPAE elle-même se déclare sur le site de l'Urssaf (net-entreprises) : aucune compétence publique ne la dépose."
+    },
+    {
+      "n": 2,
+      "slug": "contrat",
+      "titre": "Écrire le contrat",
+      "fichier": "02-contrat.md",
+      "rend": "Le contrat de travail (CDI ou CDD) relu clause par clause, avec la convention collective appliquée.",
+      "regle": "Un CDD exige un motif écrit ; sans lui, il devient un CDI. La convention collective se trouve avant le contrat, jamais après.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "rediger-le-contrat",
+          "titre": "Rédiger ou relire le contrat",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:contrat-travail-fr",
+              "role": "par défaut",
+              "pourquoi": "Choisit entre CDI et CDD, puis rédige ou relit le contrat clause par clause.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "gerer-un-cdd",
+          "titre": "Terminer ou renouveler un CDD",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:cdd-fr",
+              "role": "par défaut",
+              "pourquoi": "Dit comment terminer, renouveler ou enchaîner un CDD sans le requalifier.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "appliquer-la-convention",
+          "titre": "Appliquer la convention collective",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:convention-collective-appliquer-fr",
+              "role": "par défaut",
+              "pourquoi": "Trouve la convention collective et ce qu'elle impose au-delà du Code du travail.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ],
+      "cas": []
+    },
+    {
+      "n": 3,
+      "slug": "salaire",
+      "titre": "Vérifier le salaire et la fiche de paie",
+      "fichier": "03-salaire.md",
+      "rend": "Le salaire comparé au SMIC et au minimum de la convention, les heures supplémentaires calculées, la fiche de paie contrôlée ligne par ligne.",
+      "regle": "On contrôle une fiche de paie produite ailleurs ; on ne la calcule pas. Un écart se chiffre et se signale au cabinet ou au logiciel de paie.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "verifier-le-minimum",
+          "titre": "Vérifier le SMIC et le minimum conventionnel",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:smic-minimum-conventionnel-fr",
+              "role": "par défaut",
+              "pourquoi": "Compare le salaire au SMIC et au minimum de la convention collective.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "calculer-les-heures-supplementaires",
+          "titre": "Calculer les heures supplémentaires",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:heures-supplementaires-fr",
+              "role": "par défaut",
+              "pourquoi": "Calcule les heures supplémentaires et complémentaires et leur majoration.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "controler-la-fiche-de-paie",
+          "titre": "Contrôler la fiche de paie",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:controle-fiche-de-paie-fr",
+              "role": "par défaut",
+              "pourquoi": "Vérifie une fiche de paie ligne par ligne et dit quoi signaler.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ],
+      "cas": [],
+      "manque": "le calcul de la paie française (cotisations, net, DSN) : aucune compétence publique ne le fait ; il reste au logiciel de paie ou au cabinet."
+    },
+    {
+      "n": 4,
+      "slug": "conges-protection",
+      "titre": "Gérer les congés et la protection sociale",
+      "fichier": "04-conges-protection.md",
+      "rend": "Les congés payés acquis et pris, la mutuelle et la prévoyance mises en place avec leurs dispenses.",
+      "regle": "Les congés se comptent en jours ouvrables ou ouvrés selon ce qui est écrit, jamais mélangés. Une dispense de mutuelle se garde par écrit.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "calculer-les-conges",
+          "titre": "Calculer les congés payés",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:conges-payes-fr",
+              "role": "par défaut",
+              "pourquoi": "Calcule les congés payés acquis, pris et l'indemnité.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "mettre-en-place-la-mutuelle",
+          "titre": "Mettre en place mutuelle et prévoyance",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:mutuelle-prevoyance-salaries-fr",
+              "role": "par défaut",
+              "pourquoi": "Met en place la mutuelle et la prévoyance obligatoires et gère les dispenses.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ],
+      "cas": []
+    },
+    {
+      "n": 5,
+      "slug": "obligations",
+      "titre": "Tenir les obligations de chaque année",
+      "fichier": "05-obligations.md",
+      "rend": "Le calendrier des obligations RH qui reviennent : entretiens professionnels, affichages, document unique, déclarations.",
+      "regle": "Chaque obligation porte sa date et sa preuve écrite ; une obligation sans preuve n'est pas faite.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "suivre-les-obligations",
+          "titre": "Suivre les obligations RH",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:obligations-rh-periodiques-fr",
+              "role": "par défaut",
+              "pourquoi": "Liste les obligations RH qui reviennent chaque année et quand les faire.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ],
+      "cas": []
+    },
+    {
+      "n": 6,
+      "slug": "separation",
+      "titre": "Se séparer dans les règles",
+      "fichier": "06-separation.md",
+      "rend": "La procédure à suivre pour une fin de période d'essai ou une rupture conventionnelle, avec ses délais.",
+      "regle": "Un délai de prévenance ou de rétractation se compte en jours calendaires et se respecte au jour près. Un licenciement passe par un avocat ou un conseil : le workflow ne le conduit pas.",
+      "competences": [],
+      "taches": [
+        {
+          "slug": "rompre-la-periode-d-essai",
+          "titre": "Mettre fin à une période d'essai",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:rupture-periode-essai-fr",
+              "role": "par défaut",
+              "pourquoi": "Met fin à une période d'essai avec le bon délai de prévenance.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        },
+        {
+          "slug": "rupture-conventionnelle",
+          "titre": "Conclure une rupture conventionnelle",
+          "competences": [
+            {
+              "nom": "automatiser-son-entreprise:rupture-conventionnelle-fr",
+              "role": "par défaut",
+              "pourquoi": "Déroule la rupture conventionnelle : entretien, convention, délais, homologation.",
+              "source": "OriginSkill, originlabs-app/origin-skill-install (3 étoiles au 12/12/2026, CC BY 4.0, https://github.com/originlabs-app/origin-skill-install), copiée sans modification"
+            }
+          ]
+        }
+      ],
+      "cas": []
+    }
+  ]
+}

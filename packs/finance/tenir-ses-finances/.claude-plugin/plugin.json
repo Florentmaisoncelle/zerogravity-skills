@@ -1,0 +1,18 @@
+{
+  "name": "tenir-ses-finances",
+  "description": "Le cycle financier d'un mois en sept étapes : poser le cadre une fois, rapprocher le mois et retrouver les factures manquantes, contrôler les factures fournisseurs avant paiement, relancer les impayés, prévoir la trésorerie, remettre le dossier au cabinet comptable, préparer la TVA et la facture électronique. Rien ne se paie, ne s'envoie ni ne se corrige tout seul : chaque paiement, chaque envoi et chaque écriture restent un geste de la personne.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Zero Gravity AI"
+  },
+  "homepage": "https://zerogravity.builders",
+  "repository": "",
+  "license": "MIT",
+  "keywords": [
+    "finance",
+    "tva",
+    "comptabilite",
+    "workflow",
+    "claude-code"
+  ]
+}

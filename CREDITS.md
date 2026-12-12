@@ -4,13 +4,16 @@ Ce dépôt est sous licence MIT (voir [LICENSE](LICENSE)). Cette liste est gén�
 
 ## automatiser-son-entreprise
 
-- `packs/conseil/automatiser-son-entreprise/skills/apprendre-de-ses-corrections/SKILL.md` ligne 65 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (étape « enregistrer les corrections »), Anthropic, Apache 2.0, appelé et non recopié ; idée des règles en p
-- `packs/conseil/automatiser-son-entreprise/skills/ranger-et-filtrer/SKILL.md` ligne 65 (Apache 2.0) : *Méthode maison (discipline des filtres : export avant, critère étroit, témoins positif et négatif, relecture). Aucune pièce d'Anthropic recopiée ; pi
-- `packs/conseil/automatiser-son-entreprise/skills/rediger-dans-sa-voix/SKILL.md` ligne 63 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (`reference/reply_drafting.md`) et de `shared/voice-profile.md`, Anthropic, Apache 2.0, appelés et non recop
-- `packs/conseil/automatiser-son-entreprise/skills/regler-sa-boite/SKILL.md` ligne 65 (Apache 2.0) : *Voix : forme adaptée de small-business `shared/voice-profile.md`, Anthropic, Apache 2.0, lue et non recopiée.*
-- `packs/conseil/automatiser-son-entreprise/skills/repondre-vite-aux-demandes/SKILL.md` ligne 65 (Apache 2.0) : *Adapté de `small-business:speed-to-lead` (et de `reference/approval.md`), Anthropic, Apache 2.0, appelé et non recopié.*
-- `packs/conseil/automatiser-son-entreprise/skills/tenir-sa-boite-mail/SKILL.md` ligne 28 (Apache 2.0) : **Compagnons à installer** (marketplace d'Anthropic `anthropics/knowledge-work-plugins`, Apache 2.0) :
-- `packs/conseil/automatiser-son-entreprise/skills/trier-sa-boite/SKILL.md` ligne 67 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (avec `reference/triage_rules.md`, `reference/gotchas.md` et `shared/gmail-inbox-traps.md`), Anthropic, Apac
+- `packs/conseil/automatiser-son-entreprise/shared/LICENSE-APACHE-2.0` ligne 13 (mention de droits) : "Licensor" shall mean the copyright owner or entity authorized by
+- `packs/conseil/automatiser-son-entreprise/shared/LICENSE-APACHE-2.0` ligne 192 (Apache 2.0) : Licensed under the Apache License, Version 2.0 (the "License");
+- `packs/conseil/automatiser-son-entreprise/shared/LICENSE-CC-BY-4.0` ligne 19 (mention de droits) : original works of authorship and other material subject to copyright
+- `packs/conseil/automatiser-son-entreprise/shared/NOTICE-originskill.md` ligne 5 (licence déclarée) : Licence : Creative Commons Attribution 4.0 International (CC BY 4.0), texte dans `LICENSE-CC-BY-4.0`, à côté de ce fichier. Les sources que ces fiches
+- `packs/conseil/automatiser-son-entreprise/shared/NOTICE.md` ligne 5 (Apache 2.0) : Copyright Anthropic, PBC. Sous licence Apache 2.0 : le texte de la licence est dans `LICENSE-APACHE-2.0`, à côté de ce fichier.
+- `packs/conseil/automatiser-son-entreprise/skills/ap-processor/NOTICE.md` ligne 3 (Apache 2.0) : Compétence du plugin `small-business` d'Anthropic (https://github.com/anthropics/knowledge-work-plugins, commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c
+- `packs/conseil/automatiser-son-entreprise/skills/apprendre-de-ses-corrections/SKILL.md` ligne 65 (Apache 2.0) : *Adapté de `automatiser-son-entreprise:inbox-manager` (étape « enregistrer les corrections »), Anthropic, Apache 2.0, appelé et non recopié ; idée des
+- `packs/conseil/automatiser-son-entreprise/skills/calendrier-obligations-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
+- `packs/conseil/automatiser-son-entreprise/skills/cash-flow-snapshot/NOTICE.md` ligne 3 (Apache 2.0) : Compétence du plugin `small-business` d'Anthropic (https://github.com/anthropics/knowledge-work-plugins, commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c
+- `packs/conseil/automatiser-son-entreprise/skills/cdd-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
 
 ## leadlint
 
@@ -52,12 +55,53 @@ Ce dépôt est sous licence MIT (voir [LICENSE](LICENSE)). Cette liste est gén�
 
 ## tenir-sa-boite-mail
 
-- `packs/operations/tenir-sa-boite-mail/README.md` ligne 12 (Apache 2.0) : La première commande installe le pack ; la seconde, le plugin d'Anthropic qu'il appelle pour trier et pour répondre vite (Apache 2.0). Conseillé pour 
-- `packs/operations/tenir-sa-boite-mail/skills/apprendre-de-ses-corrections/SKILL.md` ligne 65 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (étape « enregistrer les corrections »), Anthropic, Apache 2.0, appelé et non recopié ; idée des règles en p
+- `packs/operations/tenir-sa-boite-mail/README.md` ligne 11 (Apache 2.0) : Une seule commande : le tri et la réponse rapide s'appuient sur deux compétences d'Anthropic, inbox-manager et speed-to-lead (Apache 2.0), embarquées 
+- `packs/operations/tenir-sa-boite-mail/shared/LICENSE-APACHE-2.0` ligne 13 (mention de droits) : "Licensor" shall mean the copyright owner or entity authorized by
+- `packs/operations/tenir-sa-boite-mail/shared/LICENSE-APACHE-2.0` ligne 192 (Apache 2.0) : Licensed under the Apache License, Version 2.0 (the "License");
+- `packs/operations/tenir-sa-boite-mail/shared/LICENSE-CC-BY-4.0` ligne 19 (mention de droits) : original works of authorship and other material subject to copyright
+- `packs/operations/tenir-sa-boite-mail/shared/NOTICE-originskill.md` ligne 5 (licence déclarée) : Licence : Creative Commons Attribution 4.0 International (CC BY 4.0), texte dans `LICENSE-CC-BY-4.0`, à côté de ce fichier. Les sources que ces fiches
+- `packs/operations/tenir-sa-boite-mail/shared/NOTICE.md` ligne 5 (Apache 2.0) : Copyright Anthropic, PBC. Sous licence Apache 2.0 : le texte de la licence est dans `LICENSE-APACHE-2.0`, à côté de ce fichier.
+- `packs/operations/tenir-sa-boite-mail/skills/apprendre-de-ses-corrections/SKILL.md` ligne 65 (Apache 2.0) : *Adapté de `tenir-sa-boite-mail:inbox-manager` (étape « enregistrer les corrections »), Anthropic, Apache 2.0, appelé et non recopié ; idée des règles
+- `packs/operations/tenir-sa-boite-mail/skills/inbox-manager/NOTICE.md` ligne 3 (Apache 2.0) : Compétence du plugin `small-business` d'Anthropic (https://github.com/anthropics/knowledge-work-plugins, commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c
 - `packs/operations/tenir-sa-boite-mail/skills/ranger-et-filtrer/SKILL.md` ligne 65 (Apache 2.0) : *Méthode maison (discipline des filtres : export avant, critère étroit, témoins positif et négatif, relecture). Aucune pièce d'Anthropic recopiée ; pi
-- `packs/operations/tenir-sa-boite-mail/skills/rediger-dans-sa-voix/SKILL.md` ligne 63 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (`reference/reply_drafting.md`) et de `shared/voice-profile.md`, Anthropic, Apache 2.0, appelés et non recop
-- `packs/operations/tenir-sa-boite-mail/skills/regler-sa-boite/SKILL.md` ligne 65 (Apache 2.0) : *Voix : forme adaptée de small-business `shared/voice-profile.md`, Anthropic, Apache 2.0, lue et non recopiée.*
-- `packs/operations/tenir-sa-boite-mail/skills/repondre-vite-aux-demandes/SKILL.md` ligne 65 (Apache 2.0) : *Adapté de `small-business:speed-to-lead` (et de `reference/approval.md`), Anthropic, Apache 2.0, appelé et non recopié.*
-- `packs/operations/tenir-sa-boite-mail/skills/tenir-sa-boite-mail/SKILL.md` ligne 28 (Apache 2.0) : **Compagnons à installer** (marketplace d'Anthropic `anthropics/knowledge-work-plugins`, Apache 2.0) :
-- `packs/operations/tenir-sa-boite-mail/skills/trier-sa-boite/SKILL.md` ligne 67 (Apache 2.0) : *Adapté de `small-business:inbox-manager` (avec `reference/triage_rules.md`, `reference/gotchas.md` et `shared/gmail-inbox-traps.md`), Anthropic, Apac
+- `packs/operations/tenir-sa-boite-mail/skills/rediger-dans-sa-voix/SKILL.md` ligne 63 (Apache 2.0) : *Adapté de `tenir-sa-boite-mail:inbox-manager` (`reference/reply_drafting.md`) et de `shared/voice-profile.md`, Anthropic, Apache 2.0, appelés et non 
+
+## employer-en-france
+
+- `packs/rh/employer-en-france/shared/LICENSE-APACHE-2.0` ligne 13 (mention de droits) : "Licensor" shall mean the copyright owner or entity authorized by
+- `packs/rh/employer-en-france/shared/LICENSE-APACHE-2.0` ligne 192 (Apache 2.0) : Licensed under the Apache License, Version 2.0 (the "License");
+- `packs/rh/employer-en-france/shared/LICENSE-CC-BY-4.0` ligne 19 (mention de droits) : original works of authorship and other material subject to copyright
+- `packs/rh/employer-en-france/shared/NOTICE-originskill.md` ligne 5 (licence déclarée) : Licence : Creative Commons Attribution 4.0 International (CC BY 4.0), texte dans `LICENSE-CC-BY-4.0`, à côté de ce fichier. Les sources que ces fiches
+- `packs/rh/employer-en-france/shared/NOTICE.md` ligne 5 (Apache 2.0) : Copyright Anthropic, PBC. Sous licence Apache 2.0 : le texte de la licence est dans `LICENSE-APACHE-2.0`, à côté de ce fichier.
+- `packs/rh/employer-en-france/skills/cdd-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
+- `packs/rh/employer-en-france/skills/conges-payes-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
+- `packs/rh/employer-en-france/skills/contrat-travail-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
+- `packs/rh/employer-en-france/skills/controle-fiche-de-paie-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
+- `packs/rh/employer-en-france/skills/convention-collective-appliquer-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
+
+## tenir-ses-finances
+
+- `packs/finance/tenir-ses-finances/README.md` ligne 33 (Apache 2.0) : - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) (plugin small-business, 37 926 étoiles au 12/12/2026, Apac
+- `packs/finance/tenir-ses-finances/shared/LICENSE-APACHE-2.0` ligne 13 (mention de droits) : "Licensor" shall mean the copyright owner or entity authorized by
+- `packs/finance/tenir-ses-finances/shared/LICENSE-APACHE-2.0` ligne 192 (Apache 2.0) : Licensed under the Apache License, Version 2.0 (the "License");
+- `packs/finance/tenir-ses-finances/shared/LICENSE-CC-BY-4.0` ligne 19 (mention de droits) : original works of authorship and other material subject to copyright
+- `packs/finance/tenir-ses-finances/shared/NOTICE-originskill.md` ligne 5 (licence déclarée) : Licence : Creative Commons Attribution 4.0 International (CC BY 4.0), texte dans `LICENSE-CC-BY-4.0`, à côté de ce fichier. Les sources que ces fiches
+- `packs/finance/tenir-ses-finances/shared/NOTICE.md` ligne 5 (Apache 2.0) : Copyright Anthropic, PBC. Sous licence Apache 2.0 : le texte de la licence est dans `LICENSE-APACHE-2.0`, à côté de ce fichier.
+- `packs/finance/tenir-ses-finances/skills/ap-processor/NOTICE.md` ligne 3 (Apache 2.0) : Compétence du plugin `small-business` d'Anthropic (https://github.com/anthropics/knowledge-work-plugins, commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c
+- `packs/finance/tenir-ses-finances/skills/calendrier-obligations-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
+- `packs/finance/tenir-ses-finances/skills/cash-flow-snapshot/NOTICE.md` ligne 3 (Apache 2.0) : Compétence du plugin `small-business` d'Anthropic (https://github.com/anthropics/knowledge-work-plugins, commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c
+- `packs/finance/tenir-ses-finances/skills/close-month/NOTICE.md` ligne 3 (Apache 2.0) : Compétence du plugin `small-business` d'Anthropic (https://github.com/anthropics/knowledge-work-plugins, commit ac1fedc80c3113d3e2dee55b7c5a17ff887d0c
+
+## se-mettre-en-regle
+
+- `packs/finance/se-mettre-en-regle/README.md` ligne 13 (Apache 2.0) : Conseillé pour relire un contrat : `claude plugin install legal --marketplace anthropics/knowledge-work-plugins` (Anthropic, Apache 2.0). Pour un audi
+- `packs/finance/se-mettre-en-regle/shared/LICENSE-APACHE-2.0` ligne 13 (mention de droits) : "Licensor" shall mean the copyright owner or entity authorized by
+- `packs/finance/se-mettre-en-regle/shared/LICENSE-APACHE-2.0` ligne 192 (Apache 2.0) : Licensed under the Apache License, Version 2.0 (the "License");
+- `packs/finance/se-mettre-en-regle/shared/LICENSE-CC-BY-4.0` ligne 19 (mention de droits) : original works of authorship and other material subject to copyright
+- `packs/finance/se-mettre-en-regle/shared/NOTICE-originskill.md` ligne 5 (licence déclarée) : Licence : Creative Commons Attribution 4.0 International (CC BY 4.0), texte dans `LICENSE-CC-BY-4.0`, à côté de ce fichier. Les sources que ces fiches
+- `packs/finance/se-mettre-en-regle/shared/NOTICE.md` ligne 5 (Apache 2.0) : Copyright Anthropic, PBC. Sous licence Apache 2.0 : le texte de la licence est dans `LICENSE-APACHE-2.0`, à côté de ce fichier.
+- `packs/finance/se-mettre-en-regle/skills/cgv-conformes-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
+- `packs/finance/se-mettre-en-regle/skills/droit-de-contacter-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
+- `packs/finance/se-mettre-en-regle/skills/mentions-legales-site-fr/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
+- `packs/finance/se-mettre-en-regle/skills/negocier-un-contrat/SKILL.md` ligne 4 (licence déclarée) : license: CC-BY-4.0
 

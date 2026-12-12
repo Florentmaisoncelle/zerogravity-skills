@@ -1,7 +1,7 @@
 {
   "name": "automatiser-son-entreprise",
   "description": "Construire, faire tourner et réparer ses automatisations : la boucle complète d'une seule commande (/automatiser-son-entreprise:implementer-l-ia-en-entreprise) vérifie l'installation, cartographie et nettoie le système, trouve et chiffre les opportunités, construit, teste, met en service, mesure, puis relit les compétences utilisées. Contient le pack Conseil IA.",
-  "version": "0.3.1",
+  "version": "0.4.1",
   "author": {
     "name": "Zero Gravity AI"
   },

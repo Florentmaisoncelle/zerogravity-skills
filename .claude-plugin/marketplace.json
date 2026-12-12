@@ -154,6 +154,24 @@
       "category": "human-resources"
     },
     {
+      "name": "employer-en-france",
+      "source": "./packs/rh/employer-en-france",
+      "description": "Six étapes pour employer un salarié en France sans se tromper : préparer la première embauche (dont la DPAE), écrire le contrat, vérifier le salaire et la fiche de paie, gérer congés et protection sociale, tenir les obligations de chaque année, et se séparer dans les règles. Le calcul de la paie lui-même reste au logiciel de paie ou au cabinet.",
+      "category": "human-resources"
+    },
+    {
+      "name": "tenir-ses-finances",
+      "source": "./packs/finance/tenir-ses-finances",
+      "description": "Le cycle financier d'un mois en sept étapes : poser le cadre une fois, rapprocher le mois et retrouver les factures manquantes, contrôler les factures fournisseurs avant paiement, relancer les impayés, prévoir la trésorerie, remettre le dossier au cabinet comptable, préparer la TVA et la facture électronique. Rien ne se paie, ne s'envoie ni ne se corrige tout seul : chaque paiement, chaque envoi et chaque écriture restent un geste de la personne.",
+      "category": "finance"
+    },
+    {
+      "name": "se-mettre-en-regle",
+      "source": "./packs/finance/se-mettre-en-regle",
+      "description": "Six étapes pour qu'une petite entreprise française soit en règle sur ce qu'on lui demande le plus souvent : le cadre, les mentions légales du site, les conditions générales de vente, le registre des données personnelles, les contrats et le droit de prospecter. Chaque étape rend un contrôle point par point et la liste de ce qui reste à corriger ; rien ne se publie ni ne se signe sans la personne.",
+      "category": "finance"
+    },
+    {
       "name": "creer-un-site-web",
       "source": "./packs/design/creer-un-site-web",
       "description": "Neuf étapes dans l'ordre : la carte des pages, le texte, la direction artistique, les composants, le référencement, la vitesse, l'accessibilité, la mesure et la conversion. La vitesse et l'accessibilité se mesurent, elles ne se jugent pas à l'œil.",

@@ -62,4 +62,4 @@ F01  Critère      expéditeur automatique : <adresse technique d'une organisati
 
 `boite-mail/<AAAA-MM-JJ>/06-filtres.md` : une fiche par filtre (`F01`…) avec le critère (adresse technique d'un expéditeur automatique), le libellé cible (`L03`), l'action, les deux témoins avec leurs comptes, l'état (proposé, validé, créé par la personne, relu, refusé) et la date de relecture.
 
-*Méthode maison (discipline des filtres : export avant, critère étroit, témoins positif et négatif, relecture). Aucune pièce d'Anthropic recopiée ; piège de recherche tiré de small-business `shared/gmail-inbox-traps.md`, Anthropic, Apache 2.0, lu et non recopié.*
+*Méthode maison (discipline des filtres : export avant, critère étroit, témoins positif et négatif, relecture). Aucune pièce d'Anthropic recopiée ; piège de recherche tiré de `shared/gmail-inbox-traps.md` du plugin small-business d'Anthropic (Apache 2.0), lu et non recopié.*

@@ -44,7 +44,7 @@
             {
               "nom": "automatiser-son-entreprise:trier-sa-boite",
               "role": "par défaut",
-              "pourquoi": "Appelle small-business:inbox-manager et ajoute notre surcouche : opposition en tête, rien d'archivé sans oui, des numéros jamais des noms."
+              "pourquoi": "Appelle inbox-manager (Anthropic, embarqué) et ajoute notre surcouche : opposition en tête, rien d'archivé sans oui, des numéros jamais des noms."
             }
           ]
         }
@@ -65,7 +65,7 @@
             {
               "nom": "automatiser-son-entreprise:repondre-vite-aux-demandes",
               "role": "par défaut",
-              "pourquoi": "Appelle small-business:speed-to-lead : quatre seaux, vrais créneaux lus dans l'agenda, journal dans le CRM ; l'alerte passe par le canal du client."
+              "pourquoi": "Appelle speed-to-lead (Anthropic, embarqué) : quatre seaux, vrais créneaux lus dans l'agenda, journal dans le CRM ; l'alerte passe par le canal du client."
             }
           ]
         }
